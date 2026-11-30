@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="曼赤肯香菇爸｜養貓有問題，先問香菇爸">
+<meta property="og:title" content="曼赤肯香菇爸">
+<meta property="og:description" content="養貓有問題，先問香菇爸 · 2,000+ 位毛家長的品種貓交流社群">
+<meta property="og:image" content="https://pupss4897-afk.github.io/mushroomcat/about/hero.jpg">
+<meta property="og:type" content="website">
+<title>曼赤肯香菇爸</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+<style>
+/* 版面：手機單欄名片，海軍藍封面＋香檳金細線，像一本貓咪照護手帳的扉頁 */
+:root{
+  --ink:#14233f; --ink-2:#1a3a5c; --gold:#c9a86b; --gold-soft:#e9dcc0;
+  --paper:#fafaf8; --card:#ffffff; --text:#22293a; --muted:#6b7285; --line:#e6e1d6;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC",system-ui,sans-serif;
+  --latin:"Cormorant Garamond",Georgia,serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0e1726; --card:#15213a; --text:#e8e6e0; --muted:#a3abbd; --line:#2a3858; --gold-soft:#3a3324; color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0e1726; --card:#15213a; --text:#e8e6e0; --muted:#a3abbd; --line:#2a3858; --gold-soft:#3a3324; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.75;margin:0}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+
+/* 封面 */
+.hero{position:relative;background:#14233f;color:#fafafa;overflow:hidden}
+.hero img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;max-width:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,63,0) 38%,rgba(20,35,63,.55) 62%,#14233f 96%)}
+.hero-text{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-block:0 28px}
+.eyebrow{font-family:var(--latin);font-style:italic;font-size:19px;letter-spacing:.06em;color:#e9d3a6;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:#c9a86b}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(38px,10vw,52px);line-height:1.15;margin:6px 0 8px;letter-spacing:.02em;text-wrap:balance}
+.tag{font-size:17px;color:#e8e4da;margin:0}
+.tag b{color:#e9d3a6;font-weight:700}
+
+/* 三個數字 */
+.stats{background:#14233f;color:#fafafa;padding-block:4px 30px}
+.stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(201,168,107,.45)}
+.stats li{padding:16px 4px 0;text-align:center}
+.stats li+li{border-left:1px solid rgba(201,168,107,.25)}
+.stats strong{display:block;font-family:var(--serif);font-size:24px;color:#e9d3a6;line-height:1.3;font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:#c9cfdc}
+
+section{padding-block:40px 8px}
+.label{font-family:var(--latin);font-style:italic;color:var(--gold);font-size:18px;letter-spacing:.04em;margin:0}
+h2{font-family:var(--serif);font-size:26px;line-height:1.35;margin:2px 0 16px;text-wrap:balance}
+p{margin:0 0 14px}
+.hl{background:linear-gradient(transparent 62%,var(--gold-soft) 62%);font-weight:700}
+
+/* 自我介紹 */
+.letter{border-left:2px solid var(--gold);padding-left:18px}
+.sign{font-family:var(--serif);font-weight:700;color:var(--gold);text-align:right;margin-top:6px}
+
+/* 在這裡你會得到 */
+.gets{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.gets li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.gets svg{width:44px;height:44px}
+.gets h3{font-family:var(--serif);font-size:18px;margin:0 0 2px}
+.gets p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+
+/* 認證 */
+.cert{display:grid;grid-template-columns:1fr 1.05fr;gap:16px;align-items:center}
+.cert img{width:100%;border-radius:12px;aspect-ratio:3/4;object-fit:cover;object-position:50% 78%;box-shadow:0 10px 28px rgba(20,35,63,.18)}
+.cert ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;min-width:0}
+.cert li{font-size:14.5px;line-height:1.55}
+.cert b{display:block;font-family:var(--serif);font-size:16px}
+.cert small{color:var(--muted)}
+
+/* 香菇檔案 */
+.shroom{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.shroom img{width:132px;height:176px;object-fit:cover;border-radius:10px;max-width:100%}
+.shroom dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;min-width:0}
+.shroom dt{color:var(--gold);font-weight:700}
+.shroom dd{margin:0}
+
+/* 交流社群 */
+.club{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:#14233f;color:#e8e4da;border-radius:16px;padding:20px}
+.club-num{text-align:center;padding-right:18px;border-right:1px solid rgba(201,168,107,.4)}
+.club-num strong{display:block;font-family:var(--serif);font-size:34px;line-height:1.1;color:#e9d3a6;font-variant-numeric:tabular-nums}
+.club-num sup{font-size:18px}
+.club-num span{font-size:13px;color:#c9cfdc}
+.club-text{min-width:0;font-size:14.5px;line-height:1.65}
+.club-text p{margin:0 0 6px}
+.club-text b{color:#fafafa}
+@media (max-width:380px){.club{grid-template-columns:1fr}.club-num{border-right:0;padding-right:0;border-bottom:1px solid rgba(201,168,107,.4);padding-bottom:10px}}
+
+/* 連結 */
+.links{display:grid;gap:12px;padding-bottom:8px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:700;transition:transform .15s}
+.btn small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.btn i{font-style:normal;color:var(--gold);font-size:20px}
+.btn.main{background:#14233f;border-color:#14233f;color:#fafafa}
+.btn.main small{color:#c9cfdc}
+.btn.main i{color:#e9d3a6}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding-block:28px 36px}
+@media (max-width:380px){.cert{grid-template-columns:1fr}.shroom{grid-template-columns:1fr}.shroom img{width:100%;height:220px}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+img{max-width:100%}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="hero.jpg" alt="香菇：藍白賓士曼赤肯，戴著寫有香菇名字的圍兜">
+  <div class="hero-text"><div class="wrap">
+    <div class="eyebrow">Mushroom Dad</div>
+    <h1>曼赤肯香菇爸</h1>
+    <p class="tag">養貓有問題，<b>先問香菇爸</b></p>
+  </div></div>
+</header>
+<div class="stats"><div class="wrap">
+  <ul>
+    <li><strong>40萬</strong><span>TikTok 粉絲</span></li>
+    <li><strong>8 年</strong><span>陪香菇生活</span></li>
+    <li><strong>雙認證</strong><span>特寵業＋按摩</span></li>
+  </ul>
+</div></div>
+
+<main class="wrap">
+  <section>
+    <p class="label">Hello</p>
+    <h2>Hi，我是香菇爸</h2>
+    <div class="letter">
+      <p>我是短影音創作者綸綸<br>也是一隻短腿公主的爸爸 🍄</p>
+      <p>8 年前把香菇帶回家<br>從什麼都不懂的新手<br>一路走到<span class="hl">每年健檢、一天六餐</span>的固定作息<br>體重也慢慢從 5.7 公斤調整到 4.6 公斤</p>
+      <p>這一路我發現<br>很多毛家長不是不愛貓<br>是<span class="hl">看不懂貓在說什麼</span></p>
+      <p>所以我把學到的、試過的<br>整理成看得懂、做得到的方法</p>
+      <p class="sign">— 香菇爸</p>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">What you'll get</p>
+    <h2>在這裡你會得到</h2>
+    <ul class="gets">
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="#c9a86b"/><path d="M14 27c0-5 3.5-9 8-9s8 4 8 9c0 2.5-2 4-4 4h-8c-2 0-4-1.5-4-4z" fill="#c9a86b" opacity=".85"/><circle cx="15" cy="16" r="2.6" fill="#c9a86b"/><circle cx="20" cy="12.5" r="2.6" fill="#c9a86b"/><circle cx="24" cy="12.5" r="2.6" fill="#c9a86b"/><circle cx="29" cy="16" r="2.6" fill="#c9a86b"/></svg>
+        <div><h3>幼貓怎麼養</h3><p>從接回家第一週、吃飯、睡覺到不挑嘴，一步一步帶你走</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="#c9a86b"/><path d="M15 13h14v18H15z" fill="none" stroke="#c9a86b" stroke-width="2" stroke-linejoin="round"/><path d="M18.5 19h7M18.5 23h7M18.5 27h4" stroke="#c9a86b" stroke-width="2" stroke-linecap="round"/></svg>
+        <div><h3>正確觀念養貓</h3><p>飼料、罐頭、營養品的成分怎麼挑，淚痕、掉毛、軟便怎麼判斷</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="#c9a86b"/><path d="M12 30V17l5 4 5-7 5 7 5-4v13z" fill="none" stroke="#c9a86b" stroke-width="2" stroke-linejoin="round"/><circle cx="18" cy="25" r="1.6" fill="#c9a86b"/><circle cx="26" cy="25" r="1.6" fill="#c9a86b"/></svg>
+        <div><h3>讀懂貓咪行為</h3><p>咬人、亂叫、半夜暴衝、躲起來，背後在說什麼</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="#c9a86b"/><path d="M13 25c3-1 5 1 6 3m-3-9c3 0 5 3 5 5m3-9c2 1 4 4 3 7m4-3c2 2 2 5 1 7" fill="none" stroke="#c9a86b" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="22" r="13" fill="none" stroke="#c9a86b" stroke-dasharray="2 3"/></svg>
+        <div><h3>貓咪按摩與脫敏</h3><p>摸哪裡貓會放鬆、怎麼讓牠慢慢接受你的手</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="none" stroke="#c9a86b"/><path d="M22 31s-9-5.5-9-11.5A4.8 4.8 0 0 1 22 17a4.8 4.8 0 0 1 9 2.5C31 25.5 22 31 22 31z" fill="none" stroke="#c9a86b" stroke-width="2" stroke-linejoin="round"/></svg>
+        <div><h3>每天的日常保養</h3><p>健檢、體重、作息，不是等生病才照顧，是每天慢慢保養</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="label">Credentials</p>
+    <h2>不只愛貓，也認真學</h2>
+    <div class="cert">
+      <img src="cert.jpg" alt="香菇趴在實踐大學專業證書旁">
+      <ol>
+        <li><b>特定寵物業專任人員</b>實踐大學職能專業認證<br><small>臺北市動物保護處核定課程</small></li>
+        <li><b>認證寵物按摩師</b>經絡、穴位與手法<br><small>按摩是陪伴，不是醫療</small></li>
+        <li><b>短影音創作 10 年＋</b>TikTok @jolly81<br><small>累積約 40 萬粉絲</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Meet Mushroom</p>
+    <h2>這是香菇，本頻道真正的老闆</h2>
+    <div class="shroom">
+      <img src="shroom.jpg" alt="香菇戴著黃色大蝴蝶結歪頭">
+      <dl>
+        <dt>品種</dt><dd>曼赤肯短腿</dd>
+        <dt>花色</dt><dd>藍白賓士</dd>
+        <dt>年紀</dt><dd>8 歲公主</dd>
+        <dt>個性</dt><dd>淡定、有儀式感，地震也照睡</dd>
+        <dt>專長</dt><dd>每天早上叫爸爸起床</dd>
+        <dt>最愛</dt><dd>凍乾，看到會衝</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Community</p>
+    <h2>一個人養貓，不用自己摸索</h2>
+    <div class="club">
+      <div class="club-num"><strong>2,000<sup>+</sup></strong><span>位毛家長</span></div>
+      <div class="club-text">
+        <p><b>全台最多品種貓的交流群</b><br>各種品種的毛家長都在這裡</p>
+        <p>遇到問題丟進群組<br>養同品種的家長一起分享經驗</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Find me</p>
+    <h2>從這裡開始</h2>
+    <div class="links">
+      <a class="btn main" href="https://line.me/R/ti/p/@mushroom131" target="_blank" rel="noopener"><span>加入香菇爸 LINE<small>一對一諮詢 · 跟團專屬優惠 · 護貓直播參加</small></span><i>→</i></a>
+      <a class="btn" href="https://line.me/ti/g2/Ksbfz2crxegGR39iI5KDOy6zwSigHDFYTnvjYg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener"><span>加入品種貓交流社群<small>超過 2,000 位毛家長一起聊</small></span><i>→</i></a>
+      <a class="btn" href="https://pupss4897-afk.github.io/mushroomcat/" target="_blank" rel="noopener"><span>免費看照顧懶人包<small>先看簡易版，完整版到 LINE 領取</small></span><i>→</i></a>
+      <a class="btn" href="https://www.instagram.com/love_mushroom55/" target="_blank" rel="noopener"><span>Instagram<small>@love_mushroom55</small></span><i>→</i></a>
+      <a class="btn" href="https://www.tiktok.com/@jolly81" target="_blank" rel="noopener"><span>TikTok<small>@jolly81</small></span><i>→</i></a>
+    </div>
+  </section>
+</main>
+<footer>© 曼赤肯香菇爸 · 陪伴，是最好的照顧</footer>
+
+</body>
+</html>
