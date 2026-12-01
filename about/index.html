@@ -38,6 +38,22 @@ h1{font-family:var(--serif);font-weight:900;font-size:clamp(38px,10vw,52px);line
 .tag{font-size:17px;color:#e8e4da;margin:0}
 .tag b{color:#e9d3a6;font-weight:700}
 
+/* 千萬觀看 */
+.badge{display:inline-flex;align-items:center;gap:6px;margin-bottom:12px;padding:6px 14px;border-radius:99px;background:linear-gradient(110deg,#c9a86b,#f3dfb2 45%,#c9a86b 60%,#e9d3a6);background-size:220% 100%;color:#14233f;font-size:14px;font-weight:700;box-shadow:0 6px 18px rgba(201,168,107,.45);animation:閃 3.2s linear infinite}
+.badge b{font-family:var(--serif);font-size:17px;font-weight:900}
+@keyframes 閃{0%{background-position:120% 0}100%{background-position:-100% 0}}
+.big{text-align:center;padding:22px 0 18px}
+.big-k{display:block;font-size:13px;letter-spacing:.3em;color:#c9cfdc}
+.stats .big strong{display:block;font-family:var(--serif);font-size:clamp(52px,15vw,72px);line-height:1.1;font-weight:900;background:linear-gradient(180deg,#fff4d6,#e9d3a6 45%,#c9a86b);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;filter:drop-shadow(0 4px 18px rgba(201,168,107,.35))}
+.stats .big strong sup{font-size:.45em;vertical-align:top;margin-left:2px}
+.big em,.stats em{font-style:normal}
+.big-s{display:block;font-size:13.5px;color:#c9cfdc;margin-top:4px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+.btn.main{animation:呼吸 2.4s ease-in-out infinite}
+@keyframes 呼吸{0%,100%{box-shadow:0 0 0 0 rgba(201,168,107,.55)}50%{box-shadow:0 0 0 9px rgba(201,168,107,0)}}
+@media (prefers-reduced-motion:reduce){.badge,.btn.main{animation:none}.reveal{opacity:1;transform:none}}
+
 /* 三個數字 */
 .stats{background:#14233f;color:#fafafa;padding-block:4px 30px}
 .stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(201,168,107,.45)}
@@ -114,15 +130,17 @@ img{max-width:100%}
 <header class="hero">
   <img src="hero.jpg" alt="香菇：藍白賓士曼赤肯，戴著寫有香菇名字的圍兜">
   <div class="hero-text"><div class="wrap">
+    <div class="badge">🏆 半年突破 <b>1,000 萬</b> 觀看</div>
     <div class="eyebrow">Mushroom Dad</div>
     <h1>曼赤肯香菇爸</h1>
-    <p class="tag">養貓有問題，<b>先問香菇爸</b></p>
+    <p class="tag">千萬毛家長都在看<br>養貓有問題，<b>先問香菇爸</b></p>
   </div></div>
 </header>
 <div class="stats"><div class="wrap">
+  <div class="big"><span class="big-k">半年累積觀看</span><strong><em data-to="1000">0</em> 萬<sup>+</sup></strong><span class="big-s">每天都有新的毛家長 從這裡開始學養貓</span></div>
   <ul>
-    <li><strong>40萬</strong><span>TikTok 粉絲</span></li>
-    <li><strong>8 年</strong><span>陪香菇生活</span></li>
+    <li><strong><em data-to="40">0</em>萬</strong><span>TikTok 粉絲</span></li>
+    <li><strong><em data-to="8">0</em> 年</strong><span>陪香菇生活</span></li>
     <li><strong>雙認證</strong><span>特寵業＋按摩</span></li>
   </ul>
 </div></div>
@@ -223,5 +241,18 @@ img{max-width:100%}
 </main>
 <footer>© 曼赤肯香菇爸 · 陪伴，是最好的照顧</footer>
 
+<script>
+// 數字往上跳、段落滑進來
+(function(){
+  var 跳 = function(el){ var to = +el.dataset.to, t0 = null;
+    function f(t){ if(!t0) t0 = t; var p = Math.min(1,(t-t0)/1400), e = 1-Math.pow(1-p,3);
+      el.textContent = Math.round(to*e).toLocaleString(); if(p<1) requestAnimationFrame(f); }
+    requestAnimationFrame(f); };
+  var 看 = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return;
+    var el = e.target; 看.unobserve(el); if(el.dataset.to) 跳(el); else el.classList.add('on'); }); },{threshold:.2}) : null;
+  document.querySelectorAll('[data-to]').forEach(function(el){ 看 ? 看.observe(el) : el.textContent = (+el.dataset.to).toLocaleString(); });
+  document.querySelectorAll('main section').forEach(function(el){ if(!看) return; el.classList.add('reveal'); 看.observe(el); });
+})();
+</script>
 </body>
 </html>
