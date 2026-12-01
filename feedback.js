@@ -106,9 +106,10 @@
     }
 
     // 看過人數還不到 100 → 先不顯示小數字，改成真實的頻道成績
+    var 看過行 = seen.parentNode;
     function 顯示看過(n) {
-      if (n >= 100) { seen.parentNode.innerHTML = '🐾 已經有 <b data-n>' + n.toLocaleString() + '</b> 位毛家長看過這篇'; seen = seen.parentNode.querySelector('[data-n]') || seen; }
-      else seen.parentNode.innerHTML = '🐾 香菇爸影片 <b>每月破百萬觀看</b> ~ 親自整理';
+      看過行.style.display = '';
+      看過行.innerHTML = n >= 100 ? '🐾 已經有 <b>' + n.toLocaleString() + '</b> 位毛家長看過這篇' : '🐾 香菇爸影片 <b>每月破百萬觀看</b> ~ 親自整理';
     }
     fetch(API + 'stat?p=' + encodeURIComponent(page)).then(function (r) { return r.json(); }).then(function (r) {
       if (!r.ok) return;
@@ -116,7 +117,7 @@
       if (r.看過) 顯示看過(r.看過);
       show(r.留言);
     }).catch(function () { show([]); });
-    post('hit', {}).then(function (r) { if (r.ok) 顯示看過(r.看過 || 1); }).catch(function () { seen.parentNode.style.display = 'none'; });
+    post('hit', {}).then(function (r) { if (r.ok) 顯示看過(r.看過 || 1); }).catch(function () { 看過行.style.display = 'none'; });
 
     var form = box.querySelector('form'), msg = box.querySelector('.fb-msg'), send = form.querySelector('button');
     form.addEventListener('submit', function (e) {
