@@ -33,6 +33,8 @@
 .wrap>.fb,.main-content>.fb{margin:18px 0 6px}\
 .fb-seen{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:#958a79;margin-bottom:12px}\
 .fb-seen b{color:#a9835c;font-size:15px}\
+.fb-seen .fb-big{display:block;font-size:14px;font-weight:800;color:#5c4a36}.fb-seen .fb-big b{font-size:22px;color:#b8863c;margin:0 2px}\
+.fb-seen .fb-bigs{display:block;font-size:11.5px;color:#958a79;margin-top:2px}\
 .fb h3{font-size:14.5px;text-align:center;margin:0 0 9px}\
 .fb-re{display:grid;grid-template-columns:1fr 1fr;gap:8px}\
 .fb-re button{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 6px;border-radius:14px;border:1.5px solid #eadfcd;background:#fbf5e9;font:inherit;font-size:13px;font-weight:800;color:#5a5246;cursor:pointer;transition:.15s}\
@@ -108,8 +110,8 @@
     // 看過人數還不到 100 → 先不顯示小數字，改成真實的頻道成績
     var 看過行 = seen.parentNode;
     function 顯示看過(n) {
-      看過行.style.display = '';
-      看過行.innerHTML = n >= 100 ? '🐾 已經有 <b>' + n.toLocaleString() + '</b> 位毛家長看過這篇' : '🐾 香菇爸影片 <b>每月破百萬觀看</b> ~ 親自整理';
+      看過行.style.display = ''; if (n < 100) { 看過行.style.flexDirection = 'column'; 看過行.style.textAlign = 'center'; 看過行.style.gap = '0'; }
+      看過行.innerHTML = n >= 100 ? '🐾 已經有 <b>' + n.toLocaleString() + '</b> 位毛家長看過這篇' : '<span class="fb-big">🏆 香菇爸頻道 半年突破 <b>1000 萬</b> 觀看</span><small class="fb-bigs">千萬毛家長都在看的照護筆記 ~ 香菇爸親自整理</small>';
     }
     fetch(API + 'stat?p=' + encodeURIComponent(page)).then(function (r) { return r.json(); }).then(function (r) {
       if (!r.ok) return;
