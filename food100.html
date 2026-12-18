@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta name="author" content="香菇爸・綸綸老師 Jolly">
+  <meta name="copyright" content="© 2026 香菇爸・原創內容，未經授權請勿轉載或重製">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fbf5e9">
+  <meta name="description" content="香菇爸整理貓咪能吃的 100 種食物：肉、海鮮、蔬菜、水果、穀物 每一種怎麼給、小知識，加上份量計算、千萬不能給的 16 種">
+  <meta property="og:title" content="貓咪能吃的百大食物｜香菇爸・陪你養貓">
+  <meta property="og:description" content="100 種食物 每一種怎麼給、給多少 ~ 還有千萬不能給的 16 種">
+  <meta property="og:image" content="icons/food100/鮭魚.jpg">
+  <title>貓咪能吃的百大食物｜香菇爸・陪你養貓</title>
+  <style>
+    :root{--cream:#fbf5e9;--cream2:#f4ead7;--ink:#5a5246;--soft:#958a79;--line:#eadfcd;--gold:#d39a2c;--gold2:#fbefd6;--green:#7fae86;--green2:#e3eee5;--danger:#b96559;--red2:#fff3ef;--shadow:0 8px 24px rgba(150,130,100,.12)}
+    *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft JhengHei",sans-serif;color:var(--ink);background:#e9e0d2;line-height:1.65;min-height:100vh}
+    button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}img{max-width:100%;display:block}
+    .app{width:100%;max-width:440px;min-height:100vh;margin:auto;background:radial-gradient(circle at 15% 0,#fff 0,transparent 38%),var(--cream);box-shadow:0 0 50px rgba(120,100,70,.18);padding-bottom:92px;overflow:hidden}
+    .head{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:40px 1fr 40px;align-items:center;gap:10px;padding:12px 16px;background:rgba(251,245,233,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .back,.home{width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:14px;background:#fff;text-decoration:none;box-shadow:var(--shadow);font-weight:800}
+    .head-title{text-align:center}.head-title strong{display:block;font-family:"Noto Serif TC","Songti TC",serif;font-size:16px}.head-title small{display:block;color:var(--soft);font-size:10px;letter-spacing:1px}
+    .hero{padding:20px 18px 10px}
+    .hero-card{position:relative;border-radius:26px;overflow:hidden;color:#fff;box-shadow:0 18px 38px rgba(190,140,50,.28);background:#c98a2a}
+    .mosaic{display:grid;grid-template-columns:repeat(6,1fr)}
+    .mosaic img{width:100%;aspect-ratio:1;object-fit:cover}
+    .hero-tx{position:absolute;inset:0;padding:22px 20px;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(110,68,12,.78) 68%,rgba(95,58,10,.95) 100%);display:flex;flex-direction:column;justify-content:flex-end}
+    .kicker{align-self:flex-start;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.25);font-size:10.5px;font-weight:800;letter-spacing:1px}
+    .hero h1{margin-top:8px;font-family:"Noto Serif TC","Songti TC",serif;font-size:30px;line-height:1.3;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+    .hero p{margin-top:5px;font-size:12.5px;opacity:.95}
+    .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}
+    .stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 2px;text-align:center;box-shadow:0 4px 12px rgba(150,130,100,.06)}
+    .stats span{font-size:18px;display:block}.stats b{display:block;font-size:15px;color:var(--gold);font-family:"Noto Serif TC",serif}.stats small{font-size:10px;color:var(--soft)}
+    .section{padding:18px}.section.alt{background:rgba(255,255,255,.4);border-block:1px solid rgba(234,223,205,.8)}
+    .num{display:block;color:var(--gold);font-size:10px;font-weight:900;letter-spacing:1.4px}
+    .title-row{margin-bottom:12px}.title-row h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:21px;margin-top:3px}.title-row p{margin-top:3px;color:var(--soft);font-size:11.5px}
+    /* 小測驗 */
+    .qzs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.qz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:11px;box-shadow:0 5px 16px rgba(150,130,100,.07)}
+    .qz>b{font-size:14px}
+    .qbtn{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}
+    .qbtn button{border:1px solid var(--line);background:var(--cream);border-radius:11px;padding:6px 2px;font-size:12px;font-weight:800}
+    .qres{display:none;margin-top:8px;padding:8px 9px;border-radius:11px;font-size:11px;line-height:1.75;background:var(--green2)}
+    .qres span{display:block;font-weight:900;font-size:12.5px;margin-bottom:1px}
+    .qz.done .qres{display:block}.qz.wrong .qres{background:var(--red2)}
+    .qz.done .qbtn button{opacity:.45}.qz.done .qbtn button.pick{opacity:1;border-color:var(--gold)}
+    .score{text-align:center;font-size:12.5px;font-weight:800;color:var(--gold);margin-top:4px;min-height:20px}
+    /* 份量 */
+    .calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px;box-shadow:var(--shadow)}
+    .calc label{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:800}
+    .calc input[type=range]{width:100%;accent-color:var(--gold);margin:10px 0 4px}
+    .calc .w{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--gold)}
+    .res3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}
+    .res3 div{background:var(--gold2);border-radius:13px;padding:9px 4px;text-align:center}
+    .res3 img{width:44px;height:44px;border-radius:50%;object-fit:cover;margin:0 auto 4px;border:2px solid #fff}
+    .res3 b{display:block;font-size:17px;font-family:"Noto Serif TC",serif;color:#8a5a12}.res3 small{font-size:10.5px;color:#8a7350}
+    .tip{margin-top:10px;font-size:11px;color:var(--soft);line-height:1.75}
+    /* 清單 */
+    .search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px;box-shadow:0 4px 12px rgba(150,130,100,.06)}
+    .search input{border:0;outline:0;flex:1;font-size:14px;background:none}
+    .tabs{display:flex;gap:6px;overflow-x:auto;margin:0 -18px 12px;padding:2px 18px 4px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+    .tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;white-space:nowrap}
+    .tab i{font-style:normal;font-size:10px;color:var(--soft);margin-left:4px}
+    .tab.on{background:var(--gold);border-color:var(--gold);color:#fff}.tab.on i{color:#fff}
+    .cathead{display:flex;align-items:baseline;gap:8px;margin:14px 2px 8px}.cathead b{font-family:"Noto Serif TC",serif;font-size:17px}.cathead small{font-size:11px;color:var(--soft)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .fc{position:relative;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;padding:0;text-align:center;box-shadow:0 5px 14px rgba(150,130,100,.08);transition:transform .15s}
+    .fc:active{transform:scale(.96)}
+    .fc img{width:100%;aspect-ratio:1;object-fit:cover;background:var(--cream2)}
+    .fc b{display:block;font-size:12.5px;padding:6px 3px 7px;line-height:1.3}
+    .fc em{position:absolute;top:6px;left:6px;font-style:normal;font-size:9.5px;font-weight:800;background:rgba(255,255,255,.92);color:#9a6a1a;border-radius:999px;padding:1px 7px}
+    .fc .no{position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.35);color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}
+    .empty{text-align:center;color:var(--soft);font-size:12.5px;padding:20px}
+    /* 彈窗 */
+    .sheet{position:fixed;inset:0;z-index:50;display:none;background:rgba(60,45,25,.45);backdrop-filter:blur(3px)}
+    .sheet.on{display:flex;align-items:flex-end;justify-content:center}
+    .sh{width:100%;max-width:440px;background:var(--cream);border-radius:26px 26px 0 0;overflow:hidden;animation:up .25s ease;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+    @keyframes up{from{transform:translateY(60px);opacity:0}}
+    .sh-img{position:relative}.sh-img img{width:100%;height:230px;object-fit:cover}
+    .sh-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.92);font-weight:900}
+    .sh-tag{position:absolute;left:14px;bottom:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.92);font-size:11px;font-weight:800;color:#9a6a1a}
+    .sh-bd{padding:16px 18px 4px}
+    .sh-bd h3{font-family:"Noto Serif TC",serif;font-size:24px}
+    .sh-row{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;margin-top:11px;padding:11px 12px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+    .sh-row span{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px;background:var(--gold2)}
+    .sh-row b{display:block;font-size:11px;color:var(--soft);letter-spacing:.5px}.sh-row p{font-size:14px;font-weight:700;line-height:1.6}
+    .sh-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 18px 0}
+    .sh-nav button{border:1px solid var(--line);background:#fff;border-radius:13px;padding:10px;font-size:12.5px;font-weight:800}
+    /* 原則 */
+    .step{display:grid;grid-template-columns:30px 1fr;gap:11px;align-items:center;padding:11px 13px;border-radius:15px;background:#fff;border:1px solid var(--line);margin-bottom:7px}
+    .step i{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:900;background:var(--gold)}
+    .step b{font-size:13.5px}.step small{display:block;color:var(--soft);font-size:11.5px;line-height:1.6}
+    .ngs{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+    .ng{display:grid;grid-template-columns:34px 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:9px 10px;border-radius:14px;background:var(--red2);border:1px solid #f1d3c9}
+    .ng span{grid-row:1/3;font-size:24px;text-align:center}.ng b{font-size:12.5px;color:var(--danger)}.ng small{font-size:10.5px;color:#8b6e66;line-height:1.4}
+    .urgent{display:grid;grid-template-columns:36px 1fr;gap:11px;padding:13px;margin-top:10px;border:1px solid rgba(185,101,89,.25);border-radius:16px;background:#fff6f2}
+    .urgent>span{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;background:var(--danger);color:#fff;font-weight:900}
+    .urgent b{color:var(--danger);font-size:12.5px}.urgent p{font-size:11.5px;color:#806962;margin-top:2px}
+    .qa{display:grid;gap:8px}
+    .qitem{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden}
+    .qhead{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px;border:0;background:none;text-align:left;font-size:13px;font-weight:800}
+    .qplus{font-size:17px;color:#c9beab;transition:.2s}.qitem.open .qplus{transform:rotate(45deg)}
+    .qbody{display:none;padding:0 13px 13px;font-size:12px;color:#6f6658;line-height:1.85}.qitem.open .qbody{display:block}
+    .links{display:grid;gap:9px}
+    .link-card{display:grid;grid-template-columns:38px 1fr auto;gap:11px;align-items:center;padding:12px 13px;border:1px solid var(--line);border-radius:16px;background:#fff;text-decoration:none}
+    .link-card span:first-child{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:var(--cream2);font-size:19px}
+    .link-card b{font-size:13px}.link-card small{display:block;color:var(--soft);font-size:10.5px}.link-card i{font-style:normal;color:var(--soft)}
+    .sources{padding:16px 18px;background:var(--cream2);font-size:9.5px;color:var(--soft);line-height:1.8}.sources strong{display:block;color:var(--ink);margin-bottom:3px}
+    .bottom{position:fixed;left:50%;bottom:0;z-index:30;transform:translateX(-50%);width:100%;max-width:440px;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+    .bottom a{height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:15px;background:#06c755;color:#fff;text-decoration:none;font-weight:900;font-size:13px;box-shadow:0 6px 16px rgba(6,199,85,.24)}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KD4Y1VHLGC"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KD4Y1VHLGC');</script>
+</head>
+<body>
+<div class="app">
+  <header class="head"><a class="back" href="javascript:history.length>1?history.back():location.href='index.html'" aria-label="返回">‹</a><div class="head-title"><strong>貓咪能吃的百大食物</strong><small>SHROOM FOOD GUIDE</small></div><a class="home" href="index.html" aria-label="首頁">🏠</a></header>
+
+  <div class="hero"><div class="hero-card">
+    <div class="mosaic"><img src="icons/food100/鮭魚.jpg" alt=""><img src="icons/food100/南瓜.jpg" alt=""><img src="icons/food100/藍莓.jpg" alt=""><img src="icons/food100/雞胸肉.jpg" alt=""><img src="icons/food100/西瓜.jpg" alt=""><img src="icons/food100/紅蘿蔔.jpg" alt=""><img src="icons/food100/蝦子.jpg" alt=""><img src="icons/food100/木瓜.jpg" alt=""><img src="icons/food100/熟蛋黃.jpg" alt=""><img src="icons/food100/地瓜.jpg" alt=""><img src="icons/food100/鯖魚.jpg" alt=""><img src="icons/food100/香蕉.jpg" alt=""><img src="icons/food100/牛肉.jpg" alt=""><img src="icons/food100/小黃瓜.jpg" alt=""><img src="icons/food100/蘋果.jpg" alt=""><img src="icons/food100/貓草.jpg" alt=""><img src="icons/food100/沙丁魚.jpg" alt=""><img src="icons/food100/四季豆.jpg" alt=""></div>
+    <div class="hero-tx"><span class="kicker">🍽️ 香菇爸整理・100 種</span><h1>貓咪能吃的<br>百大食物</h1><p>每一種怎麼給、給多少 ~ 點照片就看得到</p></div>
+  </div>
+  <div class="stats"><div><span>🍗</span><b>20</b><small>肉類</small></div><div><span>🐟</span><b>15</b><small>海鮮</small></div><div><span>🥕</span><b>25</b><small>蔬菜</small></div><div><span>🍎</span><b>20</b><small>水果</small></div><div><span>🍚</span><b>20</b><small>穀物</small></div></div>
+  </div>
+
+  <section class="section">
+    <div class="title-row"><span class="num">01・先考考你</span><h2>這些能給嗎？</h2><p>猜猜看 ~ 很多毛家長第一題就錯 🤣</p></div>
+    <div class="qzs"><div class="qz" data-a="no"><b>一般牛奶</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>多數成貓對乳糖不耐受 喝了容易軟便～想給就選寵物羊奶</p></div><div class="qz" data-a="yes"><b>南瓜泥</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>蒸軟壓成泥 一小匙拌飯 很多毛家長拿來當便便小幫手</p></div><div class="qz" data-a="no"><b>人喝的雞湯</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>人煮的湯幾乎都有洋蔥、大蒜和鹽～要給就自己煮無鹽的</p></div><div class="qz" data-a="yes"><b>煮熟的蝦子</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>去殼、去尾、去腸泥 切小段 一兩隻就夠</p></div><div class="qz" data-a="no"><b>葡萄</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>葡萄和葡萄乾對貓可能很危險 一顆都不要冒險</p></div><div class="qz" data-a="no"><b>人吃的鮪魚罐頭</b><div class="qbtn"><button data-v="yes">⭕ 可以</button><button data-v="no">❌ 不行</button></div><p class="qres"><span></span>油漬、鹽漬太重 要選寵物用或水煮無鹽的</p></div></div>
+    <p class="score" id="score"></p>
+  </section>
+
+  <section class="section alt" id="list">
+    <div class="title-row"><span class="num">02・百大清單</span><h2>100 種可以吃的</h2><p>點照片 ~ 看怎麼給和小知識</p></div>
+    <div class="search">🔍<input id="q" placeholder="找找看：南瓜、鮭魚、藍莓…" autocomplete="off"></div>
+    <div class="tabs"><button class="tab on" data-c="">全部<i>100</i></button><button class="tab" data-c="肉">🍗 肉類＆蛋<i>20</i></button><button class="tab" data-c="魚">🐟 海鮮<i>15</i></button><button class="tab" data-c="菜">🥕 蔬菜<i>25</i></button><button class="tab" data-c="果">🍎 水果<i>20</i></button><button class="tab" data-c="穀">🍚 穀物＆其他<i>20</i></button></div>
+    <div id="grid"></div>
+  </section>
+
+  <section class="section">
+    <div class="title-row"><span class="num">03・給多少</span><h2>一天可以加多少？</h2><p>加菜零食 一天不超過總熱量的 1 成</p></div>
+    <div class="calc">
+      <label>你家主子幾公斤？<span class="w"><span id="kg">4</span> kg</span></label>
+      <input type="range" id="kgr" min="1.5" max="9" step="0.5" value="4">
+      <p style="font-size:11.5px;color:var(--soft)">一天加菜的熱量上限 ≈ <b id="kcal" style="color:var(--ink)"></b> 大卡，大約是：</p>
+      <div class="res3">
+        <div><img src="icons/food100/雞胸肉.jpg" alt=""><b id="r1"></b><small>克 熟雞胸肉</small></div>
+        <div><img src="icons/food100/鮭魚.jpg" alt=""><b id="r2"></b><small>克 熟鮭魚</small></div>
+        <div><img src="icons/food100/牛肉.jpg" alt=""><b id="r3"></b><small>克 熟瘦牛肉</small></div>
+      </div>
+      <p class="tip">三選一 不是三個都給喔 🤣　以一般成貓粗估 ~ 幼貓、胖胖貓、老貓、有在看醫生的 請跟獸醫確認</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="title-row"><span class="num">04・給之前</span><h2>香菇爸的 5 個原則</h2><p>同一種食物 怎麼給差很多</p></div>
+    <div class="step"><i>1</i><div><b>一定要煮熟</b><small>生肉生魚 生蛋白都先不要</small></div></div>
+    <div class="step"><i>2</i><div><b>完全不調味</b><small>鹽、醬油、蔥蒜、油炸 都不行</small></div></div>
+    <div class="step"><i>3</i><div><b>去骨 去刺 去籽 去核</b><small>切成小塊 不要整塊給</small></div></div>
+    <div class="step"><i>4</i><div><b>少量就好</b><small>加菜是配角 主食還是完整營養的貓糧</small></div></div>
+    <div class="step"><i>5</i><div><b>新食物一次只試一種</b><small>一小口 觀察 1～2 天 便便、精神都正常再給</small></div></div>
+  </section>
+
+  <section class="section">
+    <div class="title-row"><span class="num">05・紅色警戒</span><h2>這些千萬不能給</h2><p>家裡常見 但對貓很危險</p></div>
+    <div class="ngs"><div class="ng"><span>🧅</span><b>洋蔥</b><small>煮熟的、粉末的都不行</small></div><div class="ng"><span>🧄</span><b>大蒜</b><small>比洋蔥更濃縮</small></div><div class="ng"><span>🌿</span><b>韭菜・青蔥</b><small>跟洋蔥同一家</small></div><div class="ng"><span>🍇</span><b>葡萄・葡萄乾</b><small>一顆都不要冒險</small></div><div class="ng"><span>🍫</span><b>巧克力</b><small>越黑越危險</small></div><div class="ng"><span>☕</span><b>咖啡・茶</b><small>咖啡因 貓很敏感</small></div><div class="ng"><span>🍷</span><b>酒精</b><small>一點點都不行</small></div><div class="ng"><span>🍬</span><b>木糖醇</b><small>口香糖、無糖點心常見</small></div><div class="ng"><span>🥜</span><b>夏威夷豆</b><small>堅果類都先別給</small></div><div class="ng"><span>🍞</span><b>生麵團</b><small>會在肚子裡發酵</small></div><div class="ng"><span>⭐</span><b>楊桃</b><small>台灣常見 要小心</small></div><div class="ng"><span>🥒</span><b>醃漬品</b><small>太鹹</small></div><div class="ng"><span>🍜</span><b>人吃的湯和剩菜</b><small>多半有蔥蒜和鹽</small></div><div class="ng"><span>🦴</span><b>熟骨頭</b><small>煮過的骨頭容易斷成尖片</small></div><div class="ng"><span>🍄</span><b>野生菇</b><small>認不出來的菇都不要</small></div><div class="ng"><span>🥛</span><b>一般牛奶</b><small>多數成貓乳糖不耐</small></div></div>
+    <div class="urgent"><span>!</span><div><b>不小心吃到了</b><p>不要等症狀出現 記下吃了什麼、吃多少 先打給獸醫</p></div></div>
+  </section>
+
+  <section class="section alt">
+    <div class="title-row"><span class="num">06・常見問題</span><h2>毛家長最常問</h2></div>
+    <div class="qa"><div class="qitem"><button class="qhead">可以每天給嗎？<span class="qplus">+</span></button><div class="qbody">可以少量 但加菜加起來 一天不要超過總熱量的 1 成～主食還是完整營養的貓糧 加菜是配角</div></div><div class="qitem"><button class="qhead">幼貓可以吃嗎？<span class="qplus">+</span></button><div class="qbody">幼貓腸胃比較敏感 4 個月前建議先以主食為主～之後想試 一次只試一種 一小口就好</div></div><div class="qitem"><button class="qhead">吃了拉肚子怎麼辦？<span class="qplus">+</span></button><div class="qbody">先停掉那個新食物 觀察 1～2 天～如果一直拉、吐、不吃、沒精神 請直接帶去看獸醫</div></div><div class="qitem"><button class="qhead">為什麼都要煮熟？<span class="qplus">+</span></button><div class="qbody">生肉生魚可能有細菌和寄生蟲 有些生魚還會破壞維生素 B1～煮熟最安心</div></div><div class="qitem"><button class="qhead">有慢性病的貓可以吃嗎？<span class="qplus">+</span></button><div class="qbody">腎臟、泌尿、腸胃、糖尿病的貓 吃的東西有特別限制～加任何新食物前 先問你的獸醫</div></div></div>
+  </section>
+
+  <section class="section">
+    <div class="title-row"><span class="num">07・延伸閱讀</span><h2>吃飯相關</h2></div>
+    <div class="links">
+      <a class="link-card" href="picky-eater.html"><span>🍽️</span><span><b>貓咪挑食怎麼辦</b><small>五個徵兆 ~ 七天調整計畫</small></span><i>›</i></a>
+      <a class="link-card" href="can-ng.html"><span>🥫</span><span><b>罐罐成分怎麼看</b><small>卡拉膠・膠類・澱粉 地雷</small></span><i>›</i></a>
+      <a class="link-card" href="water-tips.html"><span>💧</span><span><b>騙喝水 12 招</b><small>無鹽雞湯也是一招</small></span><i>›</i></a>
+    </div>
+  </section>
+
+  <div class="sources"><strong>參考資料</strong>ASPCA 寵物毒物控制中心「對寵物有害的食物」清單・WSAVA 全球營養指南・一般寵物營養衛教資料。本頁為日常飲食衛教 不取代獸醫診療。<br>照片：Wikimedia Commons／Openverse 創用 CC 授權圖片</div>
+</div>
+
+<div class="sheet" id="sheet"><div class="sh">
+  <div class="sh-img"><img id="sImg" alt=""><button class="sh-x" id="sX" aria-label="關閉">✕</button><span class="sh-tag" id="sTag"></span></div>
+  <div class="sh-bd"><h3 id="sName"></h3>
+    <div class="sh-row"><span>🥄</span><div><b>怎麼給</b><p id="sHow"></p></div></div>
+    <div class="sh-row"><span>💡</span><div><b>香菇爸小知識</b><p id="sFact"></p></div></div>
+    <div class="sh-row"><span id="sCi"></span><div><b id="sCn"></b><p id="sCr"></p></div></div>
+  </div>
+  <div class="sh-nav"><button id="sPrev">‹ 上一個</button><button id="sNext">下一個 ›</button></div>
+</div></div>
+
+<nav class="bottom bottom-nav"><a href="https://agentone.metaepoch.life/link/channels/ifVUGO3ckT" target="_blank" rel="noopener" data-ga="百大食物-底部LINE">💬 加入 LINE・領《百大食物清單》</a></nav>
+
+<script>
+const F=[{"n": "雞胸肉", "c": "肉", "t": "新手首選", "h": "水煮放涼 撕成細絲", "f": "低脂高蛋白 最不容易出錯的第一口加菜"}, {"n": "雞腿肉", "c": "肉", "t": "去皮", "h": "去皮去骨 水煮切小丁", "f": "比雞胸香、比較軟嫩 挑嘴貓接受度高"}, {"n": "雞心", "c": "肉", "t": "", "h": "水煮切小塊", "f": "雞心含牛磺酸 貓咪自己沒辦法大量合成 一定要從食物來"}, {"n": "雞胗", "c": "肉", "t": "", "h": "煮到軟 切很細", "f": "有嚼勁 可以讓牠多咬幾下 吃慢一點"}, {"n": "雞肝", "c": "肉", "t": "少量", "h": "煮熟壓成泥 指甲大小就好", "f": "維生素A很多 太常吃反而會過量 一週一兩次就好"}, {"n": "火雞肉", "c": "肉", "t": "", "h": "水煮撕絲", "f": "跟雞肉一樣精瘦 很多貓罐罐的主角"}, {"n": "鴨肉", "c": "肉", "t": "", "h": "去皮水煮", "f": "雞肉吃膩時的替換選擇"}, {"n": "鴨胸", "c": "肉", "t": "去皮", "h": "去掉肥皮 煮熟切丁", "f": "鴨胸的油都在皮 去掉就很精瘦"}, {"n": "鵝肉", "c": "肉", "t": "去皮", "h": "去皮水煮 少量", "f": "味道濃 適合當偶爾的換口味"}, {"n": "牛肉", "c": "肉", "t": "", "h": "瘦的部位 煮熟切小丁", "f": "紅肉的鐵質比白肉多 但脂肪也較高 挑瘦的"}, {"n": "牛心", "c": "肉", "t": "", "h": "煮熟切小塊", "f": "跟雞心一樣是牛磺酸來源 心臟其實是肌肉"}, {"n": "羊肉", "c": "肉", "t": "", "h": "去肥 煮熟", "f": "脂肪偏高 少量換口味就好"}, {"n": "豬里肌", "c": "肉", "t": "瘦肉", "h": "一定要全熟 不加醬", "f": "豬肉要煮到全熟 里肌是最瘦的部位"}, {"n": "兔肉", "c": "肉", "t": "", "h": "去骨 煮熟", "f": "兔肉是很多低敏飼料用的「新蛋白」"}, {"n": "鹿肉", "c": "肉", "t": "", "h": "煮熟切小塊", "f": "也是常見的低敏新蛋白來源"}, {"n": "熟蛋黃", "c": "肉", "t": "", "h": "蛋煮全熟 取一點點壓碎", "f": "蛋黃香 少量拌飯 很多貓會很捧場"}, {"n": "熟蛋白", "c": "肉", "t": "", "h": "一定要煮熟", "f": "生蛋白會影響身體吸收生物素 煮熟就沒問題"}, {"n": "鵪鶉蛋", "c": "肉", "t": "煮熟", "h": "煮熟剝殼 切開給", "f": "一口大小剛好 但整顆對貓來說熱量不低"}, {"n": "寵物羊奶", "c": "肉", "t": "", "h": "選寵物專用 少量", "f": "多數成貓對牛奶的乳糖不耐受 寵物羊奶比較溫和"}, {"n": "無糖優格", "c": "肉", "t": "少量", "h": "無糖原味 一小匙", "f": "發酵過乳糖比較少 但還是先一點點試"}, {"n": "鮭魚", "c": "魚", "t": "", "h": "煮熟去刺 剝小塊", "f": "有 Omega-3 香氣重 很多貓的最愛"}, {"n": "鯖魚", "c": "魚", "t": "", "h": "煮熟去刺", "f": "油脂豐富 一次少量就好"}, {"n": "沙丁魚", "c": "魚", "t": "", "h": "選水煮無鹽 或自己煮", "f": "小型魚 罐頭要挑水煮、無鹽、無油"}, {"n": "鱈魚", "c": "魚", "t": "", "h": "清蒸去刺", "f": "白肉魚 脂肪低 口感軟"}, {"n": "鯛魚", "c": "魚", "t": "", "h": "煮熟去刺", "f": "台灣常見的白肉魚片 好處理"}, {"n": "鱸魚", "c": "魚", "t": "", "h": "清蒸去刺 剝小塊", "f": "肉質細嫩 刺要挑乾淨"}, {"n": "虱目魚", "c": "魚", "t": "", "h": "魚肚煮熟 刺一定要挑乾淨", "f": "台灣在地魚 細刺特別多 要很小心"}, {"n": "秋刀魚", "c": "魚", "t": "", "h": "烤熟不調味 去刺", "f": "油脂多 香 偶爾給就好"}, {"n": "鮪魚", "c": "魚", "t": "少量", "h": "煮熟或水煮無鹽罐", "f": "大型魚 不適合天天吃 人吃的油漬鹽漬罐頭不行"}, {"n": "鰹魚", "c": "魚", "t": "", "h": "煮熟去刺", "f": "柴魚片就是鰹魚做的"}, {"n": "白帶魚", "c": "魚", "t": "", "h": "煮熟 刺挑乾淨", "f": "肉嫩 但骨刺細長要小心"}, {"n": "比目魚", "c": "魚", "t": "", "h": "清蒸去刺", "f": "白肉、刺少 好處理"}, {"n": "蝦子", "c": "魚", "t": "", "h": "煮熟 去殼去腸泥 切小段", "f": "一定要熟 殼和尾巴都要拿掉"}, {"n": "干貝", "c": "魚", "t": "", "h": "煮熟 切小塊", "f": "鮮味重 少量就很香"}, {"n": "蟹肉", "c": "魚", "t": "", "h": "真的蟹肉 煮熟去殼", "f": "「蟹肉棒」是加工品 鹽和添加物多 不算"}, {"n": "南瓜", "c": "菜", "t": "膳食纖維", "h": "蒸軟 壓成泥 一小匙", "f": "有膳食纖維 很多人拿來當便便小幫手"}, {"n": "地瓜", "c": "菜", "t": "", "h": "蒸熟去皮 壓泥", "f": "天然的甜 一小口就好 澱粉多別給太多"}, {"n": "紅蘿蔔", "c": "菜", "t": "", "h": "煮軟 切碎或打泥", "f": "一定要煮軟 生的又硬又難咬"}, {"n": "綠花椰菜", "c": "菜", "t": "", "h": "燙軟 切小朵", "f": "有些貓喜歡咬花椰菜的口感"}, {"n": "白花椰菜", "c": "菜", "t": "", "h": "燙軟 切小朵", "f": "口味清淡 拌在肉裡"}, {"n": "四季豆", "c": "菜", "t": "", "h": "燙熟 切小段", "f": "口感脆 低熱量"}, {"n": "小黃瓜", "c": "菜", "t": "", "h": "去皮切小丁", "f": "水分很多 夏天的小點心"}, {"n": "櫛瓜", "c": "菜", "t": "", "h": "煮軟 切丁", "f": "軟、水分多 好消化"}, {"n": "高麗菜", "c": "菜", "t": "", "h": "燙軟 切碎", "f": "少量就好 吃多容易脹氣"}, {"n": "大白菜", "c": "菜", "t": "", "h": "燙軟 切碎", "f": "清甜 水分多"}, {"n": "青江菜", "c": "菜", "t": "", "h": "燙軟 切碎", "f": "葉菜類 少量拌一點"}, {"n": "小白菜", "c": "菜", "t": "", "h": "燙軟 切碎", "f": "一樣當拌料 少量"}, {"n": "地瓜葉", "c": "菜", "t": "", "h": "燙熟切碎", "f": "台灣家常菜 不要加蒜炒"}, {"n": "豌豆", "c": "菜", "t": "", "h": "煮熟 壓扁", "f": "很多貓飼料也有用豌豆"}, {"n": "玉米粒", "c": "菜", "t": "", "h": "煮熟 壓碎 幾粒就好", "f": "整顆不好消化 要壓碎"}, {"n": "甜椒", "c": "菜", "t": "", "h": "去籽煮軟 切碎", "f": "甜椒不辣 辣椒不行"}, {"n": "冬瓜", "c": "菜", "t": "", "h": "去皮去籽 煮軟", "f": "水分很多 清淡"}, {"n": "絲瓜", "c": "菜", "t": "", "h": "去皮 煮軟", "f": "軟嫩 水分多"}, {"n": "蘆筍", "c": "菜", "t": "", "h": "煮軟 只取嫩的尖端", "f": "纖維粗的部分切掉"}, {"n": "秋葵", "c": "菜", "t": "", "h": "燙熟切片", "f": "黏黏的口感 少量"}, {"n": "芹菜", "c": "菜", "t": "", "h": "煮軟 切很碎", "f": "纖維長 一定要切碎"}, {"n": "萵苣", "c": "菜", "t": "", "h": "洗淨切碎", "f": "水分多 有些貓喜歡啃葉子"}, {"n": "山藥", "c": "菜", "t": "", "h": "一定要煮熟 去皮", "f": "生山藥的黏液會刺激 煮熟才給"}, {"n": "馬鈴薯", "c": "菜", "t": "去皮去芽", "h": "一定要煮熟 發芽發綠的不要", "f": "生的和發芽的部分有龍葵鹼 煮熟去芽才行"}, {"n": "白蘿蔔", "c": "菜", "t": "", "h": "煮軟 切小丁", "f": "燉湯常見 但湯不要加鹽"}, {"n": "藍莓", "c": "果", "t": "", "h": "一次一兩顆 對半切", "f": "小小一顆 剛好當零食"}, {"n": "蘋果", "c": "果", "t": "去籽", "h": "去皮去籽 切小丁", "f": "蘋果籽和核不要給"}, {"n": "西瓜", "c": "果", "t": "去籽", "h": "去皮去籽 取紅肉", "f": "水分多 夏天消暑 一兩小口"}, {"n": "木瓜", "c": "果", "t": "", "h": "去皮去籽 取果肉", "f": "軟 好入口"}, {"n": "香蕉", "c": "果", "t": "", "h": "一小片 壓碎", "f": "糖分高 一小片就好"}, {"n": "哈密瓜", "c": "果", "t": "", "h": "去皮去籽 一小口", "f": "很多貓會被它的香味吸引"}, {"n": "洋香瓜", "c": "果", "t": "", "h": "去皮去籽 一小口", "f": "跟哈密瓜一樣 少量"}, {"n": "草莓", "c": "果", "t": "", "h": "去蒂 切小塊", "f": "糖分偏高 一兩小塊"}, {"n": "芒果", "c": "果", "t": "", "h": "去皮去核 取果肉", "f": "很甜 只給一小口"}, {"n": "梨子", "c": "果", "t": "", "h": "去皮去籽 切小丁", "f": "水分多 清脆"}, {"n": "水蜜桃", "c": "果", "t": "去核", "h": "去皮去核 取果肉", "f": "桃子的核和葉子都不行 只給果肉"}, {"n": "蔓越莓", "c": "果", "t": "", "h": "新鮮的 一兩顆", "f": "蔓越莓乾通常加很多糖 不要"}, {"n": "覆盆子", "c": "果", "t": "", "h": "一兩顆", "f": "小顆好吃 少量"}, {"n": "黑莓", "c": "果", "t": "", "h": "一兩顆", "f": "跟覆盆子一樣 少量就好"}, {"n": "桑椹", "c": "果", "t": "", "h": "洗淨 一兩顆", "f": "台灣春天常見 會染色 小心地毯"}, {"n": "鳳梨", "c": "果", "t": "", "h": "去皮去心 一小口", "f": "偏酸 有些貓不喜歡"}, {"n": "奇異果", "c": "果", "t": "", "h": "去皮 一小口", "f": "有些貓對奇異果的反應像木天蓼"}, {"n": "火龍果", "c": "果", "t": "", "h": "取果肉 一小口", "f": "紅肉的會讓便便變紅 不要嚇到"}, {"n": "芭樂", "c": "果", "t": "", "h": "去籽 切小丁", "f": "籽很硬 一定要去掉"}, {"n": "蓮霧", "c": "果", "t": "", "h": "去頭去籽 一小口", "f": "水分多 清甜"}, {"n": "白飯", "c": "穀", "t": "", "h": "煮軟 少量拌肉", "f": "貓是肉食動物 米飯當配角就好"}, {"n": "糙米", "c": "穀", "t": "", "h": "煮很軟", "f": "比白米硬 要煮久一點"}, {"n": "胚芽米", "c": "穀", "t": "", "h": "煮軟", "f": "跟白飯一樣 少量"}, {"n": "紫米", "c": "穀", "t": "", "h": "煮軟", "f": "少量拌料"}, {"n": "燕麥", "c": "穀", "t": "", "h": "煮成燕麥粥 無糖", "f": "不加糖不加牛奶"}, {"n": "藜麥", "c": "穀", "t": "", "h": "煮熟", "f": "很多無穀飼料會用藜麥"}, {"n": "小米", "c": "穀", "t": "", "h": "煮成粥", "f": "小小顆 煮軟好入口"}, {"n": "大麥", "c": "穀", "t": "", "h": "煮軟", "f": "少量拌料"}, {"n": "蕎麥", "c": "穀", "t": "", "h": "煮軟", "f": "少量就好"}, {"n": "薏仁", "c": "穀", "t": "", "h": "煮到很軟", "f": "要煮透 不然不好消化"}, {"n": "貓草", "c": "穀", "t": "最愛", "h": "讓牠自己啃", "f": "貓草通常是小麥草或燕麥草 很多貓會吃了再吐毛"}, {"n": "貓薄荷", "c": "穀", "t": "", "h": "乾燥的灑一點點", "f": "大概 7 成的貓有反應 幼貓通常沒反應"}, {"n": "木天蓼", "c": "穀", "t": "", "h": "木天蓼棒給牠啃", "f": "有些對貓薄荷沒反應的貓 對木天蓼有反應"}, {"n": "魚油", "c": "穀", "t": "少量", "h": "寵物用的 照包裝份量", "f": "新加任何營養品前 先問獸醫比較安心"}, {"n": "無鹽雞湯", "c": "穀", "t": "", "h": "自己煮 不加鹽蔥蒜", "f": "騙喝水的好幫手 人喝的湯多半有洋蔥大蒜"}, {"n": "無鹽柴魚片", "c": "穀", "t": "", "h": "寵物用無鹽的 一小撮", "f": "香味超強 挑嘴貓的拌飯神器"}, {"n": "無調味海苔", "c": "穀", "t": "", "h": "無調味的 一小片", "f": "人吃的調味海苔太鹹 不行"}, {"n": "嫩豆腐", "c": "穀", "t": "", "h": "燙過 少量", "f": "植物蛋白 只是配角"}, {"n": "香菇", "c": "穀", "t": "", "h": "一定要煮熟 切碎 少量", "f": "市售食用香菇煮熟可以 野生菇絕對不行"}, {"n": "椰子油", "c": "穀", "t": "少量", "h": "一點點拌飯", "f": "油脂高 一次一點點就好"}];
+const C={"肉": ["🍗", "肉類＆蛋", "煮熟 去皮去骨 不調味"], "魚": ["🐟", "海鮮", "煮熟 去刺去殼"], "菜": ["🥕", "蔬菜", "煮軟 切碎或打成泥"], "果": ["🍎", "水果", "去皮去籽去核 一兩小口"], "穀": ["🍚", "穀物＆其他", "煮軟 當配角"]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let cur='',view=[],idx=0;
+function card(x){const i=F.indexOf(x)+1;return `<button class="fc" data-i="${i-1}"><img src="icons/food100/${x.n}.jpg" alt="${x.n}" loading="lazy" onerror="this.style.visibility='hidden'">${x.t?`<em>${x.t}</em>`:''}<span class="no">${i}</span><b>${x.n}</b></button>`}
+function render(){
+  const q=$('#q').value.trim();
+  view=F.filter(x=>(!cur||x.c===cur)&&(!q||(x.n+x.h+x.f).includes(q)));
+  if(!view.length){$('#grid').innerHTML='<p class="empty">沒找到這個 🥲 不確定能不能給的 先問獸醫比較安心</p>';return}
+  let h='';
+  for(const k of Object.keys(C)){const g=view.filter(x=>x.c===k);if(!g.length)continue;h+=`<div class="cathead"><b>${C[k][0]} ${C[k][1]}</b><small>${C[k][2]}</small></div><div class="grid">${g.map(card).join('')}</div>`}
+  $('#grid').innerHTML=h;
+}
+function open_(i){idx=view.indexOf(F[i]);if(idx<0){view=F;idx=i}show()}
+function show(){const x=view[idx];$('#sImg').src='icons/food100/'+x.n+'.jpg';$('#sName').textContent=x.n;$('#sHow').textContent=x.h;$('#sFact').textContent=x.f;
+  $('#sTag').textContent=`${C[x.c][0]} ${C[x.c][1]}・第 ${F.indexOf(x)+1} 種`+(x.t?`・${x.t}`:'');
+  $('#sCi').textContent=C[x.c][0];$('#sCn').textContent=C[x.c][1]+'共通原則';$('#sCr').textContent=C[x.c][2];
+  $('#sheet').classList.add('on');document.body.style.overflow='hidden';if(window.gtag)gtag('event','food_open',{food:x.n})}
+function close_(){$('#sheet').classList.remove('on');document.body.style.overflow=''}
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('.fc');if(b)open_(+b.dataset.i)});
+$('#sX').onclick=close_;$('#sheet').onclick=e=>{if(e.target.id==='sheet')close_()};
+$('#sPrev').onclick=()=>{idx=(idx-1+view.length)%view.length;show()};$('#sNext').onclick=()=>{idx=(idx+1)%view.length;show()};
+$('#q').oninput=render;
+$$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.toggle('on',x===t));cur=t.dataset.c;render()});
+render();
+// 小測驗
+let got=0,ans=0;
+$$('.qz').forEach(z=>z.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(z.classList.contains('done'))return;
+  const ok=b.dataset.v===z.dataset.a;b.classList.add('pick');z.classList.add('done');if(!ok)z.classList.add('wrong');
+  z.querySelector('.qres span').textContent=(ok?'答對了 ✓ ':'其實是… ')+(z.dataset.a==='yes'?'可以給':'不行');
+  ans++;if(ok)got++;if(ans===6)$('#score').textContent=`你答對 ${got} / 6 題`+(got===6?' 根本是貓咪營養師 👑':got>=4?' 很棒耶 ❤️':' 沒關係 往下看就學會了 🤣');}));
+// 份量
+function calc(){const w=+$('#kgr').value;$('#kg').textContent=w;const k=Math.round(70*Math.pow(w,.75)*1.2*.1);
+  $('#kcal').textContent=k;$('#r1').textContent=Math.round(k/1.65);$('#r2').textContent=Math.round(k/2.06);$('#r3').textContent=Math.round(k/2.2)}
+$('#kgr').oninput=calc;calc();
+document.addEventListener('click',e=>{const h=e.target.closest('.qhead');if(h)h.closest('.qitem').classList.toggle('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close_()});
+</script>
+<!--香菇爸-COPYRIGHT © 2026 香菇爸｜原創內容 未經授權請勿轉載或重製｜IG @love_mushroom55-->
+<div style="max-width:460px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom));text-align:center;font-size:10.5px;line-height:1.85;color:#a89f8c">© 2026 香菇爸 ｜ 原創內容，未經授權請勿轉載或重製<br>🍄 <a href="https://www.instagram.com/love_mushroom55" target="_blank" rel="noopener" style="color:#8fb89a;text-decoration:none;font-weight:700">香菇爸 @love_mushroom55</a></div>
+<script src="search-index.js"></script>
+<script src="search.js"></script>
+<script src="feedback.js" defer></script>
+</body>
+</html>
