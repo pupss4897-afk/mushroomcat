@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>幼貓 0–12 個月逐月 100 個檢查點｜香菇爸</title>
+<meta name="description" content="香菇爸整理：幼貓 0–12 個月逐月 100 個檢查點，幾月做什麼都寫好了。追蹤香菇爸！留言「100」領《0到12個月幼貓100個檢查點》。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream:#faf1de;
+    --cream-2:#f4e7cd;
+    --paper:#fffaf0;
+    --ink:#43301f;
+    --ink-soft:#7a6248;
+    --brown:#8a5a33;
+    --caramel:#c98a4b;
+    --sage:#7d8f69;
+    --sage-bg:#eef0e2;
+    --star-bg:#fdf0bd;
+    --star-ink:#8a6d1a;
+    --line:#e7d6b8;
+    --shadow:0 10px 30px rgba(122,84,40,.12);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(560px 320px at 85% -60px, rgba(201,138,75,.20), transparent 65%),
+      radial-gradient(480px 300px at -10% 240px, rgba(125,143,105,.16), transparent 65%),
+      var(--cream);
+    color:var(--ink);
+    font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+    line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 18px 56px}
+
+  /* ---------- hero ---------- */
+  header{padding:38px 0 8px;text-align:center}
+  .brand{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;font-weight:700;letter-spacing:.22em;color:var(--brown);
+    border:1px solid var(--line);background:rgba(255,250,240,.75);
+    padding:6px 14px 6px 16px;border-radius:999px;
+  }
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--caramel)}
+  h1{
+    font-family:"Noto Serif TC",serif;font-weight:900;
+    font-size:clamp(32px,8.4vw,54px);line-height:1.22;margin:20px 0 6px;letter-spacing:.01em;
+  }
+  h1 .num{color:var(--brown);white-space:nowrap}
+  .sub{font-size:clamp(15px,4vw,18px);color:var(--ink-soft);margin:8px auto 0;max-width:560px}
+  .sub strong{color:var(--ink)}
+  .hero-note{
+    margin:20px auto 0;max-width:620px;text-align:left;
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:14px 18px;font-size:14.5px;color:var(--ink-soft);box-shadow:var(--shadow);
+  }
+  .hero-note b{color:var(--ink)}
+  .hero-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  button,.btn{
+    font:inherit;font-weight:700;font-size:15px;cursor:pointer;
+    min-height:44px;padding:10px 20px;border-radius:999px;
+    border:1px solid var(--brown);background:var(--brown);color:#fff8ec;
+    text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+    transition:transform .15s ease,background .15s ease;
+  }
+  button:hover,.btn:hover{background:#7a4e2b}
+  button:active{transform:scale(.98)}
+  .btn.ghost{background:transparent;color:var(--brown)}
+  .btn.ghost:hover{background:rgba(138,90,51,.08)}
+  .copied{font-size:13px;color:var(--sage);font-weight:700;min-height:20px;margin-top:8px}
+
+  /* ---------- 20 grid recap ---------- */
+  section{margin-top:38px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h2{font-family:"Noto Serif TC",serif;font-size:clamp(21px,5.4vw,27px);margin:0;line-height:1.3}
+  .sec-head .hint{font-size:13.5px;color:var(--ink-soft)}
+  .grid20{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:8px;
+    background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:14px;box-shadow:var(--shadow);
+  }
+  .grid20 span{
+    text-align:center;font-size:13px;font-weight:700;padding:10px 1px;white-space:nowrap;
+    background:var(--cream);border:1px solid var(--cream-2);border-radius:12px;
+  }
+  .grid20 span.star{background:var(--star-bg);border-color:#ecd98a;color:var(--star-ink)}
+  @media(min-width:640px){.grid20{grid-template-columns:repeat(5,1fr)}.grid20 span{font-size:14.5px}}
+
+  .star-box{
+    margin-top:14px;background:linear-gradient(180deg,#fef6d8,#fdf0bd);
+    border:1px solid #ecd98a;border-radius:20px;padding:18px;
+  }
+  .star-box h3{margin:0 0 6px;font-size:17px}
+  .star-box p{margin:0;font-size:14.5px;color:#6d5a22}
+  .star-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .star-tags a{
+    text-decoration:none;font-weight:900;font-size:15px;color:var(--star-ink);
+    background:#fffdf4;border:1px solid #e3cf7e;border-radius:999px;
+    padding:8px 16px;min-height:40px;display:inline-flex;align-items:center;
+  }
+
+  /* ---------- month nav ---------- */
+  nav.months{
+    position:sticky;top:0;z-index:20;margin:38px -18px 0;padding:10px 18px;
+    background:rgba(250,241,222,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+    display:flex;gap:6px;flex-wrap:wrap;justify-content:center;
+  }
+  nav.months a{
+    text-decoration:none;font-weight:700;font-size:13px;color:var(--brown);
+    background:var(--paper);border:1px solid var(--line);border-radius:999px;
+    padding:7px 11px;min-height:38px;display:inline-flex;align-items:center;white-space:nowrap;
+  }
+  @media(min-width:640px){nav.months a{font-size:14px;padding:8px 14px;min-height:40px}}
+  nav.months a:active{background:var(--cream-2)}
+
+  /* ---------- month sections ---------- */
+  .month{scroll-margin-top:118px;margin-top:34px}
+  ol.checks li{scroll-margin-top:118px}
+  @media(min-width:640px){.month,ol.checks li{scroll-margin-top:76px}}
+  .month-head{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .month-badge{
+    flex:none;font-family:"Noto Serif TC",serif;font-weight:900;font-size:19px;
+    color:#fff8ec;background:var(--sage);border-radius:14px;padding:8px 14px;line-height:1.25;text-align:center;
+  }
+  .month-badge small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;opacity:.9}
+  .month-head h2{font-size:clamp(19px,5vw,24px)}
+  .month-head p{margin:2px 0 0;font-size:13.5px;color:var(--ink-soft)}
+  ol.checks{
+    list-style:none;margin:14px 0 0;padding:0;
+    display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  }
+  @media(min-width:700px){ol.checks{grid-template-columns:repeat(3,1fr)}}
+  ol.checks li{
+    display:flex;gap:10px;align-items:flex-start;
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:11px 12px;font-size:15px;font-weight:500;line-height:1.45;
+  }
+  ol.checks .n{
+    flex:none;min-width:30px;height:30px;border-radius:50%;
+    background:var(--cream-2);color:var(--brown);
+    font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center;
+    margin-top:-1px;
+  }
+  ol.checks li.star{background:var(--star-bg);border-color:#ecd98a}
+  ol.checks li.star .n{background:#f3dd8a;color:var(--star-ink)}
+  ol.checks li.star .t::after{content:" ★";color:var(--star-ink);font-weight:900}
+  .legend{font-size:13px;color:var(--ink-soft);margin-top:12px;text-align:center}
+  .legend b{color:var(--star-ink)}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:48px;text-align:center}
+  .end-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:22px;
+    padding:26px 20px;box-shadow:var(--shadow);
+  }
+  .end-card .big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(20px,5.6vw,26px);line-height:1.4;margin:0}
+  .end-card p{color:var(--ink-soft);font-size:14.5px;margin:10px auto 0;max-width:520px}
+  .fine{font-size:12.5px;color:var(--ink-soft);margin-top:22px;line-height:1.8}
+  .fine a{color:var(--brown);font-weight:700}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
+  @media print{
+    nav.months,.hero-actions,.copied{display:none}
+    body{background:#fff}
+    .month{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="brand"><span class="dot"></span>香菇爸 · 幼貓照護</span>
+    <h1>幼貓 0–12 個月<br />逐月 <span class="num">100 個</span>檢查點</h1>
+    <p class="sub">影片裡是 <strong>20 件必做的事</strong>，這裡是更大的那份：<br />幾個月做什麼，逐月都寫好了。</p>
+    <div class="hero-note">
+      照月份看就好，不用一次做完。<b>疫苗、驅蟲、結紮的時間每隻貓不同，請以你的獸醫建議為準。</b>先截圖或複製存下來，陪牠一個月一個月長大。
+    </div>
+    <div class="hero-actions">
+      <button type="button" id="copyBtn">複製 100 個檢查點全文</button>
+      <a class="btn ghost" href="#m0">直接看逐月清單 ↓</a>
+    </div>
+    <div class="copied" id="copyMsg" role="status" aria-live="polite"></div>
+  </header>
+
+  <section aria-labelledby="h20">
+    <div class="sec-head">
+      <h2 id="h20">先回顧：十二個月前必做 20 件事</h2>
+      <span class="hint">影片那 20 格，★ 三件有時間窗</span>
+    </div>
+    <div class="grid20" id="grid20"></div>
+    <div class="star-box">
+      <h3>★ 這 3 件，漏掉長大很難補</h3>
+      <p>社會化、刷牙習慣、結紮評估都有時間窗。下面的 100 個檢查點裡，相關項目都標了 ★，看到就多留意。</p>
+      <div class="star-tags">
+        <a href="#item-19">★ 社會化</a>
+        <a href="#item-49">★ 刷牙習慣</a>
+        <a href="#item-59">★ 結紮評估</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="months" aria-label="依月份跳轉">
+    <a href="#m0">0–2 個月</a>
+    <a href="#m2">2–3 個月</a>
+    <a href="#m3">3–4 個月</a>
+    <a href="#m4">4–5 個月</a>
+    <a href="#m5">5–6 個月</a>
+    <a href="#m6">6–8 個月</a>
+    <a href="#m8">8–10 個月</a>
+    <a href="#m10">10–12 個月</a>
+  </nav>
+
+  <main id="list"></main>
+  <p class="legend"><b>★</b> ＝ 有時間窗的重點（社會化／刷牙／結紮評估），錯過最難補。</p>
+
+  <footer>
+    <div class="end-card">
+      <p class="big">第 100 個檢查點：<br />每天愛牠、陪牠玩。</p>
+      <p>清單會做完，陪伴不會。<b>追蹤香菇爸！</b>想查熱量、喝水量、換糧怎麼換，護貓王子工具箱都在這裡。</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://pupss4897-afk.github.io/mushroomcat/" target="_blank" rel="noopener">去護貓王子工具箱</a>
+        <button type="button" id="copyBtn2">複製全文存起來</button>
+      </div>
+    </div>
+    <p class="fine">
+      香菇爸 @love_mushroom55｜追蹤香菇爸！留言「100」領《0到12個月幼貓100個檢查點》<br />
+      本清單為一般照護整理，不能取代獸醫診斷；疫苗、驅蟲、結紮時機請依你的獸醫建議。
+    </p>
+  </footer>
+
+</div>
+
+<script>
+var TWENTY = ["打疫苗","驅蟲","結紮評估","換牙","刷牙習慣","剪指甲","梳毛","吃幼貓糧","喝夠水","貓砂訓練","逗貓棒","貓抓板","社會化","抱抱習慣","量體重","健康檢查","保暖","曬太陽","拍照","愛牠"];
+var STAR20 = {"結紮評估":1,"刷牙習慣":1,"社會化":1};
+
+var MONTHS = [
+  {id:"m0", range:"0–2 個月", theme:"打好安全感，養成生活習慣", items:[
+    "保暖的窩","睡窩離地","每天量體重","記錄食慾","觀察排便","觀察排尿","眼睛分泌物留意","耳朵保持乾淨","呼吸平穩","活動力正常","餵食方式依獸醫","離乳食慢慢嘗試","淺盤喝水","淺盤貓砂","抱的時候支撐身體","輕摸爪子習慣","輕摸耳朵習慣","輕摸嘴巴習慣","適應不同聲音","適應不同地面觸感"]},
+  {id:"m2", range:"2–3 個月", theme:"第一次健檢，疫苗與驅蟲計畫確認", items:[
+    "第一次健康檢查","疫苗計畫跟獸醫確認","驅蟲計畫跟獸醫確認","詢問是否需要糞檢","幼貓糧份量","濕食嘗試","換食要漸進","水碗多放一處","貓砂盆位置固定","貓抓板放睡醒的地方","逗貓棒短時間多次","剪指甲只剪尖端","梳毛短時間開始"]},
+  {id:"m3", range:"3–4 個月", theme:"環境安全做好，行為慢慢引導", items:[
+    "疫苗追加依獸醫安排","看體重曲線","牙齦顏色觀察","留意換牙開始","咬人就換給玩具","抓家具就引導去抓板","電線收好","小物件收好防誤食","家裡植物查毒性","窗戶與陽台防護","外出籠放家裡適應","適應訪客的聲音","叫名字給獎勵"]},
+  {id:"m4", range:"4–5 個月", theme:"換牙期，口腔習慣開始建立", items:[
+    "換牙期咬合觀察","口臭留意","刷牙先用指套適應","牙膏選貓專用","耳朵清潔先問獸醫","指甲定期檢查","吐毛球要記錄","食量隨體重調整","飲水量觀察","尿量變化記錄","便便形狀記錄","玩完要休息"]},
+  {id:"m5", range:"5–6 個月", theme:"結紮評估，體態開始管理", items:[
+    "結紮時機跟獸醫評估","認識發情徵兆","體態評分","摸得到肋骨","觀察腰身","維持活動量","益智餵食嘗試","高處休息點","保留躲藏處","換毛期加強梳毛","外出籠短程適應","就醫紀錄整理好"]},
+  {id:"m6", range:"6–8 個月", theme:"紀錄核對，日常習慣固定下來", items:[
+    "疫苗紀錄核對","驅蟲紀錄核對","牙齒換完檢查","口腔異味追蹤","體重改每月記錄","食糧熱量再評估","零食比例控制","喝水習慣維持","貓砂清潔頻率","陪玩固定時段"]},
+  {id:"m8", range:"8–10 個月", theme:"青春期精力旺盛，陪玩與引導並重", items:[
+    "社會化持續進行","貓抓板更新","睡眠作息穩定","洗澡不用太頻繁","抱抱時間慢慢增加","跳高處要防滑","清潔劑收好","認識結紮後照護（若已結紮）","體態維持計畫","玩具輪替保持新鮮"]},
+  {id:"m10", range:"10–12 個月", theme:"邁向成貓，把照護變成日常", items:[
+    "規劃年度健檢","成貓糧轉換時機問獸醫","刷牙頻率固定","剪指甲頻率固定","梳毛頻率固定","拍照留成長紀錄","緊急就醫資訊備好","晶片與登記確認","每週全身摸摸檢查","每天愛牠陪玩"]}
+];
+/* ★ 有時間窗：社會化(19,20,45,81)、刷牙(18,49,93)、結紮評估(59) */
+var STAR = {18:1,19:1,20:1,45:1,49:1,59:1,81:1,93:1};
+
+var g = document.getElementById("grid20");
+TWENTY.forEach(function(t){
+  var s = document.createElement("span");
+  s.textContent = (STAR20[t] ? "★ " : "") + t;
+  if (STAR20[t]) s.className = "star";
+  g.appendChild(s);
+});
+
+var list = document.getElementById("list");
+var n = 0;
+MONTHS.forEach(function(m){
+  var start = n + 1;
+  var sec = document.createElement("section");
+  sec.className = "month";
+  sec.id = m.id;
+  var head = document.createElement("div");
+  head.className = "month-head";
+  head.innerHTML =
+    '<div class="month-badge">' + m.range.replace(" 個月","") + '<small>個月</small></div>' +
+    '<div><h2>' + m.range + '（' + start + '–' + (start + m.items.length - 1) + '）</h2>' +
+    '<p>' + m.theme + '</p></div>';
+  sec.appendChild(head);
+  var ol = document.createElement("ol");
+  ol.className = "checks";
+  m.items.forEach(function(t){
+    n += 1;
+    var li = document.createElement("li");
+    li.id = "item-" + n;
+    if (STAR[n]) li.className = "star";
+    var num = document.createElement("span");
+    num.className = "n";
+    num.textContent = n;
+    var txt = document.createElement("span");
+    txt.className = "t";
+    txt.textContent = t;
+    li.appendChild(num);
+    li.appendChild(txt);
+    ol.appendChild(li);
+  });
+  sec.appendChild(ol);
+  list.appendChild(sec);
+});
+
+function fullText(){
+  var out = ["《0到12個月幼貓100個檢查點》香菇爸整理",
+             "照月份看就好。疫苗、驅蟲、結紮時間每隻貓不同，請以你的獸醫建議為準。",""];
+  var i = 0;
+  MONTHS.forEach(function(m){
+    var start = i + 1;
+    out.push("【" + m.range + "（" + start + "–" + (start + m.items.length - 1) + "）】" + m.theme);
+    m.items.forEach(function(t){ i += 1; out.push(i + ". " + t + (STAR[i] ? " ★" : "")); });
+    out.push("");
+  });
+  out.push("★ ＝ 有時間窗的重點：社會化、刷牙習慣、結紮評估，漏掉長大很難補。");
+  out.push("追蹤香菇爸！香菇爸 @love_mushroom55");
+  return out.join("\n");
+}
+
+function copyAll(){
+  var msg = document.getElementById("copyMsg");
+  var text = fullText();
+  function done(){ msg.textContent = "複製好了，貼到備忘錄或 LINE 就能存著慢慢看。"; }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch(e){ msg.textContent = "複製沒成功，截圖存下來也可以。"; }
+    document.body.removeChild(ta);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, fallback);
+  } else { fallback(); }
+}
+document.getElementById("copyBtn").addEventListener("click", copyAll);
+document.getElementById("copyBtn2").addEventListener("click", copyAll);
+</script>
+</body>
+</html>
