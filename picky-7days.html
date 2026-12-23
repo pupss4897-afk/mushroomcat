@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>7 天挑食矯正清單｜香菇爸・陪你養貓</title>
+    <meta name="description" content="挑食不是天生的，是寵出來的 ~ 每天只改一個動作，七天把吃飯的規矩立回來，附可以直接填的七天記錄表">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="7 天挑食矯正清單｜香菇爸・陪你養貓">
+    <meta property="og:description" content="每天只改一個動作 ~ 七天把吃飯的規矩立回來">
+    <meta property="og:image" content="https://pupss4897-afk.github.io/mushroomcat/flatface-og.jpg">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KD4Y1VHLGC"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KD4Y1VHLGC');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --cream: #faf1de;
+        --cream-2: #f4e7cd;
+        --paper: #fffaf0;
+        --ink: #43301f;
+        --ink-soft: #7a6248;
+        --brown: #8a5a33;
+        --brown-deep: #6f4525;
+        --caramel: #c98a4b;
+        --sage: #7d8f69;
+        --sage-bg: #eef0e2;
+        --star-bg: #fdf0bd;
+        --star-ink: #8a6d1a;
+        --line: #e7d6b8;
+        --red: #a83c26;
+        --red-soft: #f9e9dd;
+        --shadow: 0 10px 30px rgba(122, 84, 40, 0.12);
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(560px 320px at 85% -60px, rgba(201, 138, 75, 0.20), transparent 65%),
+          radial-gradient(480px 300px at -10% 240px, rgba(125, 143, 105, 0.16), transparent 65%),
+          var(--cream);
+        color: var(--ink);
+        font-family: "Noto Sans TC", system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; padding: 0 18px 56px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 38px 0 8px; text-align: center; }
+      .hero .from {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-size: 13px; font-weight: 700; letter-spacing: 0.22em;
+        color: var(--brown); margin: 0 0 4px;
+        border: 1px solid var(--line); background: rgba(255, 250, 240, 0.75);
+        padding: 6px 14px 6px 16px; border-radius: 999px;
+      }
+      .hero .from::before {
+        content: ""; width: 7px; height: 7px; border-radius: 50%;
+        background: var(--caramel); flex: none;
+      }
+      h1 {
+        font-family: "Noto Serif TC", serif;
+        font-weight: 900; font-size: clamp(32px, 8.4vw, 54px);
+        line-height: 1.22; margin: 20px 0 6px; letter-spacing: 0.01em;
+      }
+      h1 .accent { color: var(--brown); }
+      .hero .lede { font-size: clamp(15px, 4vw, 18px); color: var(--ink-soft); margin: 8px auto 22px; max-width: 620px; }
+      .hero .lede strong { color: var(--ink); }
+
+      .week-strip { display: flex; gap: 6px; margin: 0 0 26px; }
+      .week-strip span {
+        flex: 1; text-align: center; padding: 8px 0 7px;
+        background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+        font-weight: 700; font-size: 0.82rem; color: var(--ink-soft);
+      }
+      .week-strip span b {
+        display: block; font-family: "Noto Serif TC", serif; font-weight: 900;
+        font-size: 1.05rem; color: var(--brown); line-height: 1.25;
+      }
+
+      /* ---------- Core rules ---------- */
+      .rules { display: grid; gap: 12px; margin: 0 0 34px; }
+      @media (min-width: 640px) { .rules { grid-template-columns: repeat(3, 1fr); } }
+      .rule {
+        background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+        padding: 18px 18px 14px; box-shadow: var(--shadow);
+      }
+      .rule .no {
+        display: inline-block; font-weight: 900;
+        font-size: 0.8rem; color: var(--brown-deep); background: var(--cream-2);
+        border-radius: 999px; padding: 2px 11px; margin-bottom: 8px;
+      }
+      .rule h3 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.18rem; margin: 0 0 6px; }
+      .rule p { margin: 0; font-size: 0.93rem; color: var(--ink-soft); }
+
+      /* ---------- Safety ---------- */
+      .safety {
+        background: var(--red-soft); border: 1px solid #d98a6d;
+        border-radius: 16px; padding: 18px 20px 12px; margin: 0 0 38px;
+      }
+      .safety h2 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.15rem; margin: 0 0 8px; color: var(--red); }
+      .safety ul { margin: 0 0 8px; padding-left: 1.25em; }
+      .safety li { margin-bottom: 4px; font-size: 0.95rem; }
+      .safety li strong { color: var(--red); }
+
+      /* ---------- Section heads ---------- */
+      .sec-head { margin: 40px 0 16px; }
+      .sec-head h2 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: clamp(21px, 5.4vw, 27px); margin: 0 0 4px; line-height: 1.3; }
+      .sec-head p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* ---------- Day cards ---------- */
+      .days { display: grid; gap: 16px; }
+      .day {
+        background: var(--paper); border: 1px solid var(--line); border-radius: 20px;
+        padding: 22px 20px 16px; box-shadow: var(--shadow);
+      }
+      .day-top { display: flex; align-items: baseline; gap: 14px; margin-bottom: 4px; }
+      .day-num {
+        font-family: "Noto Serif TC", serif; font-weight: 900;
+        font-size: 2rem; line-height: 1; color: var(--caramel); white-space: nowrap;
+      }
+      .day-num small { display: block; font-family: "Noto Sans TC", sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; color: var(--ink-soft); margin-top: 3px; }
+      .day h3 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.32rem; margin: 0; line-height: 1.4; }
+      .day .why { color: var(--ink-soft); font-size: 0.94rem; margin: 6px 0 14px; }
+      ul.tasks { list-style: none; margin: 0 0 6px; padding: 0; }
+      ul.tasks li {
+        position: relative; padding: 7px 0 7px 34px; font-size: 0.98rem;
+        border-top: 1px dashed var(--line);
+      }
+      ul.tasks li:first-child { border-top: none; }
+      ul.tasks li::before {
+        content: ""; position: absolute; left: 2px; top: 12px;
+        width: 17px; height: 17px; border: 2px solid var(--brown); border-radius: 5px;
+        background: var(--paper);
+      }
+      ul.tasks li strong { color: var(--brown-deep); }
+      .day .tip {
+        margin: 10px 0 6px; background: var(--sage-bg); border-radius: 12px;
+        padding: 10px 14px; font-size: 0.9rem; color: var(--ink-soft);
+      }
+      .day .tip b { color: var(--ink); }
+
+      /* ---------- Record table ---------- */
+      .record {
+        background: var(--paper); border: 1px solid var(--line); border-radius: 20px;
+        padding: 20px; box-shadow: var(--shadow);
+      }
+      .record .rrow {
+        display: grid; grid-template-columns: 64px 1fr 1fr; gap: 12px;
+        padding: 11px 2px; border-top: 1px dashed var(--line); align-items: end;
+      }
+      .record .rrow:first-of-type { border-top: none; }
+      .record .rday { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--brown); }
+      .record .rhead { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; color: var(--ink-soft); padding-bottom: 2px; }
+      .record .blank { border-bottom: 1.5px solid var(--line); min-height: 1.6em; }
+      .record .hint { font-size: 0.86rem; color: var(--ink-soft); margin: 12px 0 2px; }
+
+      /* ---------- QA ---------- */
+      .qa { display: grid; gap: 12px; }
+      .qa-item { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px 10px; box-shadow: var(--shadow); }
+      .qa-item h3 { font-family: "Noto Serif TC", serif; font-weight: 900; font-size: 1.08rem; margin: 0 0 4px; }
+      .qa-item h3::before { content: "Q "; color: var(--caramel); }
+      .qa-item p { margin: 0 0 8px; font-size: 0.95rem; color: var(--ink-soft); }
+      .qa-item p strong { color: var(--ink); }
+
+      footer { margin-top: 46px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 0.9rem; text-align: center; }
+      footer .sign { font-family: "Noto Serif TC", serif; font-weight: 900; color: var(--ink); font-size: 1rem; }
+      footer p { margin: 4px 0; }
+    </style>
+    <style>
+      .topbar { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; background: rgba(250,241,222,.94); border-bottom: 1px solid var(--line); }
+      .topbar a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 10px; color: var(--brown-deep); font-weight: 700; font-size: .92rem; text-decoration: none; }
+      ul.tasks li { cursor: pointer; }
+      ul.tasks li:focus-visible { outline: 2px solid var(--caramel); outline-offset: 2px; border-radius: 8px; }
+      ul.tasks li.done::before { background: var(--sage); border-color: var(--sage); }
+      ul.tasks li.done::after { content: ""; position: absolute; left: 8px; top: 14px; width: 5px; height: 10px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+      ul.tasks li.done { color: var(--ink-soft); }
+      .record select, .record input { width: 100%; min-width: 0; min-height: 42px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; padding: 4px 8px; }
+      .record .rrow { align-items: center; }
+      .clear { margin-top: 10px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink-soft); font: inherit; font-size: .84rem; padding: 6px 16px; }
+      .more { display: grid; gap: 10px; margin-top: 34px; }
+      .more a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 13px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); color: var(--ink); text-decoration: none; }
+      .more small { display: block; color: var(--ink-soft); font-size: .82rem; }
+    </style>
+  </head>
+  <body>
+    <nav class="topbar"><a href="picky-eater.html">‹ 挑食怎麼辦</a><a href="index.html">回首頁</a></nav>
+    <main class="wrap">
+
+      <header class="hero">
+        <p class="from">護貓王子 ・ 香菇爸</p>
+        <h1>7 天<span class="accent">挑食</span>矯正清單</h1>
+        <p class="lede"><strong>挑食不是天生的，是寵出來的。</strong>這七天不換糧、不加菜、不討好，只做一件事：把吃飯的規矩立回來。每天只改一個動作，照著做，七天後你會看到一隻會珍惜每一餐的貓。</p>
+        <div class="week-strip" aria-hidden="true">
+          <span><b>1</b>收碗</span>
+          <span><b>2</b>不加菜</span>
+          <span><b>3</b>停零食</span>
+          <span><b>4</b>固定糧</span>
+          <span><b>5</b>先玩再吃</span>
+          <span><b>6</b>全家統一</span>
+          <span><b>7</b>定作息</span>
+        </div>
+      </header>
+
+      <section class="rules" aria-label="三個核心原則">
+        <div class="rule">
+          <span class="no">原則 1</span>
+          <h3>收掉吃到飽</h3>
+          <p>碗裡隨時有飯，貓就不會珍惜。改成定時定點，一餐吃不完就收走。</p>
+        </div>
+        <div class="rule">
+          <span class="no">原則 2</span>
+          <h3>不吃，不加菜</h3>
+          <p>一不吃就開新罐，貓學會的是「不吃，就有更好的」。這七天不吃就是等下一餐。</p>
+        </div>
+        <div class="rule">
+          <span class="no">原則 3</span>
+          <h3>零食變獎勵</h3>
+          <p>零食不再隨手給。只有吃完正餐，才配得到那一口獎勵。</p>
+        </div>
+      </section>
+
+      <section class="safety" aria-label="開始前先看">
+        <h2>開始前，先確認這三件事</h2>
+        <ul>
+          <li>這份清單是給<strong>健康的貓</strong>用的。正在生病、剛手術完、懷孕中的貓，先不要做。</li>
+          <li>矯正不是斷食。<strong>成貓連續 24 小時完全不吃、幼貓 12 小時不吃</strong>，或出現嘔吐、腹瀉、精神變差，先停下來，帶去看醫生。</li>
+          <li>全程<strong>不換糧</strong>。這七天矯正的是習慣，不是腸胃，換糧會讓你分不清牠是不吃還是拉肚子。</li>
+        </ul>
+      </section>
+
+      <div class="sec-head">
+        <h2>七天，一天一件事</h2>
+        <p>不用七件一起上。每天只守住當天那一件事，前一天的繼續保持就好。</p>
+      </div>
+
+      <section class="days">
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">01<small>DAY ONE</small></div>
+            <h3>收掉吃到飽，改成定時定點</h3>
+          </div>
+          <p class="why">第一天先把「隨時有得吃」拿掉。飢餓感回來，後面六天才推得動。</p>
+          <ul class="tasks">
+            <li>把放著吃到飽的碗<strong>收起來</strong>，今天開始一天 2～3 餐，固定時間、固定地點放飯</li>
+            <li>放飯後 <strong>30 分鐘</strong>沒吃完，整碗收走，不留、不補</li>
+            <li>記下今天每一餐<strong>吃了幾成</strong>（後面的記錄表就是記這個）</li>
+          </ul>
+          <p class="tip"><b>今天會遇到的事：</b>牠會來回聞、看你一眼走掉。這是正常的，不要心軟加東西，下一餐牠就懂了。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">02<small>DAY TWO</small></div>
+            <h3>不吃，就不加菜</h3>
+          </div>
+          <p class="why">今天守住全清單最難的一關：牠不吃，你什麼都不做。</p>
+          <ul class="tasks">
+            <li>聞一聞就走、只吃兩口，<strong>都不開新罐、不加肉泥、不拌零食</strong>誘牠</li>
+            <li>這一餐沒吃完，下一餐照常給<strong>原本的份量</strong>，不因為上一餐沒吃就加倍補償</li>
+            <li>家人先講好：今天誰都不准偷偷「可憐牠」加菜</li>
+          </ul>
+          <p class="tip"><b>記住這句：</b>你每加一次菜，牠就再學一次「不吃有更好的」，矯正直接歸零重來。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">03<small>DAY THREE</small></div>
+            <h3>零食歸零，只當獎勵</h3>
+          </div>
+          <p class="why">很多貓不是不餓，是零食吃飽了，正餐當然隨便應付。</p>
+          <ul class="tasks">
+            <li>正餐之外的零食<strong>全部停掉</strong>，包括「只是一小口」的試吃和討食</li>
+            <li>零食只出現在<strong>吃完正餐之後</strong>，當獎勵給，一次就好</li>
+            <li>獎勵的量控制在一天總熱量的 <strong>一成以內</strong>，寧可少、不要多</li>
+          </ul>
+          <p class="tip"><b>順序很重要：</b>先吃飯、再零食。順序對了，零食就從敵人變成幫你訓練的工具。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">04<small>DAY FOUR</small></div>
+            <h3>七天內，就是這一碗</h3>
+          </div>
+          <p class="why">固定同一款糧，牠才會明白：沒有別的選項，餓了就是吃這一碗。</p>
+          <ul class="tasks">
+            <li>今天起到第七天，<strong>不換糧、不混糧、不輪流開不同口味</strong>的罐</li>
+            <li>糧固定不亂換，碗洗乾淨再裝，剩糧不回倒</li>
+            <li>水碗和飯碗<strong>分開擺</strong>，水每天換新鮮的——喝水量有時才是食慾差的真兇</li>
+          </ul>
+          <p class="tip"><b>今天會遇到的事：</b>通常到第四天，多數貓會開始在放飯時間主動到碗邊等。記錄表上看得最清楚。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">05<small>DAY FIVE</small></div>
+            <h3>飯前先玩，再吃飯</h3>
+          </div>
+          <p class="why">野外的順序是狩獵成功才有飯吃。先消耗、先興奮，食慾自然被叫醒。</p>
+          <ul class="tasks">
+            <li>每一餐放飯前，先用逗貓棒<strong>陪玩 10 分鐘</strong>，玩到牠認真追、喘小口氣</li>
+            <li>玩完<strong>馬上放飯</strong>，讓「努力 → 吃飯」連成一個流程</li>
+            <li>睡前那一餐也比照辦理：玩完、吃飽，晚上比較不會吵你</li>
+          </ul>
+          <p class="tip"><b>不要用手玩：</b>用逗貓棒，不要用手逗，順便把「咬手」這個壞習慣一起擋在門外。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">06<small>DAY SIX</small></div>
+            <h3>全家統一，沒人偷餵</h3>
+          </div>
+          <p class="why">矯正失敗最常見的原因不是貓，是家裡有一個人偷偷破功。</p>
+          <ul class="tasks">
+            <li>把放飯時間和份量<strong>寫下來貼在冰箱上</strong>，誰餵都照同一張表</li>
+            <li>餵過的人在表上打個勾，避免「我以為你還沒餵」變成一天四餐</li>
+            <li>跟每位家人重申一次三原則：<strong>定時定點、不吃不加菜、零食是獎勵</strong></li>
+          </ul>
+          <p class="tip"><b>阿公阿嬤版說法：</b>不是不給牠吃，是讓牠學會好好吃飯，腸胃才會好、才會陪我們久一點。</p>
+        </article>
+
+        <article class="day">
+          <div class="day-top">
+            <div class="day-num">07<small>DAY SEVEN</small></div>
+            <h3>復盤，把作息定下來</h3>
+          </div>
+          <p class="why">最後一天不做新動作，把這週有效的規矩，變成長期作息。</p>
+          <ul class="tasks">
+            <li>看完七天記錄：<strong>哪一餐吃得最好？</strong>多半就是牠最適合的放飯時間和份量</li>
+            <li>把放飯時間、份量、飯前陪玩<strong>固定下來</strong>，之後每天照表走</li>
+            <li>以後偶爾又挑食，先回到<strong>第 2 天的規則</strong>守兩天，不要第一反應就換糧</li>
+          </ul>
+          <p class="tip"><b>畢業標準：</b>放飯會主動來、30 分鐘內吃完八成以上、不再等你加菜——恭喜，這隻貓的規矩立回來了。</p>
+        </article>
+      </section>
+
+      <div class="sec-head">
+        <h2>七天記錄表</h2>
+        <p>每天花十秒記一次就好。矯正有沒有效，不用猜，看這張表最誠實。</p>
+      </div>
+
+      <section class="record" aria-label="七天記錄表">
+        <div class="rrow">
+          <span class="rhead">天數</span>
+          <span class="rhead">今天吃了幾成</span>
+          <span class="rhead">備註（哪餐最好／有沒有偷餵）</span>
+        </div>
+        <div class="rrow"><span class="rday">Day 1</span><select data-k="r1" aria-label="第 1 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n1" type="text" maxlength="40" aria-label="第 1 天備註"></div>
+        <div class="rrow"><span class="rday">Day 2</span><select data-k="r2" aria-label="第 2 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n2" type="text" maxlength="40" aria-label="第 2 天備註"></div>
+        <div class="rrow"><span class="rday">Day 3</span><select data-k="r3" aria-label="第 3 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n3" type="text" maxlength="40" aria-label="第 3 天備註"></div>
+        <div class="rrow"><span class="rday">Day 4</span><select data-k="r4" aria-label="第 4 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n4" type="text" maxlength="40" aria-label="第 4 天備註"></div>
+        <div class="rrow"><span class="rday">Day 5</span><select data-k="r5" aria-label="第 5 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n5" type="text" maxlength="40" aria-label="第 5 天備註"></div>
+        <div class="rrow"><span class="rday">Day 6</span><select data-k="r6" aria-label="第 6 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n6" type="text" maxlength="40" aria-label="第 6 天備註"></div>
+        <div class="rrow"><span class="rday">Day 7</span><select data-k="r7" aria-label="第 7 天吃了幾成"><option value="">選一個</option><option>0 成</option><option>2 成</option><option>4 成</option><option>5 成</option><option>6 成</option><option>8 成</option><option>全部吃完</option></select><input data-k="n7" type="text" maxlength="40" aria-label="第 7 天備註"></div>
+        <p class="hint">小提示：第 1～2 天吃得少很常見，通常第 3～4 天開始回升；如果一路往下掉、或完全不吃超過上面說的時間，先停下來看醫生。</p>
+        <button type="button" class="clear" id="clearAll">清空重新開始</button>
+      </section>
+
+      <div class="sec-head">
+        <h2>最常崩潰的三個問題</h2>
+      </div>
+
+      <section class="qa">
+        <div class="qa-item">
+          <h3>牠一直叫、一直跟著我，怎麼辦？</h3>
+          <p>那是牠在測試你會不會心軟。<strong>不要兇、不要加菜</strong>，帶牠去玩逗貓棒把注意力移開就好。通常叫兩天，發現沒用，自己就停了。</p>
+        </div>
+        <div class="qa-item">
+          <h3>第二天了還是不太吃，要換糧嗎？</h3>
+          <p>先不要。只要精神、喝水、上廁所都正常，<strong>守住規則到第 4 天</strong>再判斷。但完全不吃超過 24 小時（幼貓 12 小時），或精神變差，立刻停、立刻看醫生。</p>
+        </div>
+        <div class="qa-item">
+          <h3>矯正完又慢慢挑回來，怎麼辦？</h3>
+          <p>多半是規矩又鬆了：碗又開始放著、零食又隨手給。回到<strong>第 1 天和第 2 天</strong>守兩三天就會回來，不用整份重做。</p>
+        </div>
+      </section>
+
+      <div class="more">
+        <a href="picky-eater.html"><span><b>貓咪挑食怎麼辦</b><small>五個徵兆自測・七個原因</small></span><i>›</i></a>
+        <a href="kitten-care.html#t-food"><span><b>家裡是幼貓？先看幼貓怎麼吃</b><small>幼貓餐數不要減，每個月齡不一樣</small></span><i>›</i></a>
+      </div>
+      <div data-fb></div>
+
+      <footer>
+        <p class="sign">香菇爸 ・ 護貓王子</p>
+        <p>挑食不是天生的，是寵出來的——規矩立回來，貓會自己學會珍惜每一餐。</p>
+      </footer>
+
+    </main>
+  <script>
+      (function () {
+        var KEY = 'mushroomPicky7', d = {};
+        try { d = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+        function save() { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+        var lis = [].slice.call(document.querySelectorAll('ul.tasks li')), fs = [].slice.call(document.querySelectorAll('.record [data-k]'));
+        function draw() {
+          lis.forEach(function (li, i) { li.classList.toggle('done', !!d['t' + i]); li.setAttribute('aria-checked', d['t' + i] ? 'true' : 'false'); });
+          fs.forEach(function (f) { f.value = d[f.dataset.k] || ''; });
+        }
+        lis.forEach(function (li, i) {
+          li.setAttribute('role', 'checkbox'); li.tabIndex = 0;
+          function flip() { d['t' + i] = d['t' + i] ? 0 : 1; save(); draw(); }
+          li.addEventListener('click', flip);
+          li.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); } });
+        });
+        fs.forEach(function (f) { f.addEventListener(f.tagName === 'SELECT' ? 'change' : 'input', function () { d[f.dataset.k] = f.value; save(); }); });
+        document.getElementById('clearAll').addEventListener('click', function () { if (confirm('要清空全部的打勾和記錄嗎？')) { d = {}; save(); draw(); } });
+        draw();
+      })();
+    </script>
+    <script src="feedback.js" defer></script>
+  </body>
+</html>
