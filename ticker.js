@@ -4,7 +4,7 @@
   var ITEMS = [
     { t: "🍄 本月藍藻菌開團中", u: "https://mushroomlove.pages.dev/" },
     { t: "🎉 11 月高端餐週年慶正式開始", u: "https://mushroomlove.pages.dev/food.html" },
-    { t: "📺 菇爸每週社群直播 一・二・四・六", u: "https://agentone.metaepoch.life/link/channels/ifVUGO3ckT" }
+    { t: "📺 菇爸每週社群直播 一・二・四・六", u: "https://ohana.mepoch.io/link/channels/ifVUGO3ckT" }
   ];
   if (!ITEMS.length || document.querySelector(".tkr")) return;
 

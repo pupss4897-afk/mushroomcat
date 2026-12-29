@@ -5,7 +5,7 @@
 (function () {
   var API = 'https://mushroom-cat-park.pupss4897.workers.dev/fb/';
   var me = document.currentScript;
-  var LINE = (me && me.dataset.line) || 'https://agentone.metaepoch.life/link/channels/ifVUGO3ckT';
+  var LINE = (me && me.dataset.line) || 'https://ohana.mepoch.io/link/channels/ifVUGO3ckT';
 
   // 頁面代號：cat-guide 是 guide/index，護貓網站是 mc/檔名
   var path = decodeURIComponent(location.pathname);
